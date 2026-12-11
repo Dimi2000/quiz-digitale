@@ -1,0 +1,211 @@
+{
+  "meta": {
+    "titolo": "Gérer des données, des informations et des contenus numériques",
+    "corso": "Agents experts dans les services de restauration",
+    "codice": "2023_GOL3A.347",
+    "docente": "Masella Dimitri",
+    "sogliaSuperamento": 12
+  },
+  "questions": [
+    {
+      "id": 1,
+      "q": "Comment on allume un ordinateur portable ?",
+      "options": [
+        { "t": "En le connectant à Internet.", "ok": false, "why": "Internet sert à naviguer, mais il n'allume pas l'ordinateur : il faut d'abord l'allumer." },
+        { "t": "En appuyant sur le bouton marche/arrêt.", "ok": true },
+        { "t": "En tapotant l'écran.", "ok": false, "why": "Toucher l'écran n'allume pas l'ordinateur : il faut le bouton marche/arrêt." },
+        { "t": "En offrant un café au clavier.", "ok": false, "why": "Sympa, mais le clavier ne boit pas de café ! Cherche le bouton marche/arrêt." }
+      ]
+    },
+    {
+      "id": 2,
+      "q": "Comment on connecte un ordinateur au Wi-Fi ?",
+      "options": [
+        { "t": "En branchant un câble USB.", "ok": false, "why": "Le Wi-Fi est sans fil : le câble USB sert pour les clés USB, les souris ou les téléphones." },
+        { "t": "En ouvrant Google Chrome.", "ok": false, "why": "Chrome sert à naviguer, mais il ne marche que si tu es déjà connecté à un réseau." },
+        { "t": "En bas à droite, sur l'icône du Wi-Fi, puis en choisissant un réseau.", "ok": true },
+        { "t": "En écrivant le mot de passe sur une feuille.", "ok": false, "why": "Le mot de passe s'écrit dans l'ordinateur quand tu choisis le réseau, pas sur une feuille." }
+      ]
+    },
+    {
+      "id": 3,
+      "q": "Comment vérifier si le portable est en charge ?",
+      "options": [
+        { "t": "En regardant si l'écran est allumé.", "ok": false, "why": "L'écran reste allumé même sur batterie : ça ne dit pas s'il charge." },
+        { "t": "En regardant l'icône de la batterie en bas à droite.", "ok": true },
+        { "t": "En appuyant sur la touche ESC.", "ok": false, "why": "ESC sert à annuler ou à fermer une fenêtre : il n'affiche pas la charge." },
+        { "t": "En le demandant à l'ordinateur.", "ok": false, "why": "L'ordinateur te le dit déjà : regarde l'icône de la batterie avec la prise ou l'éclair." }
+      ]
+    },
+    {
+      "id": 4,
+      "q": "À quoi sert la commande « Copier et Coller » ?",
+      "options": [
+        { "t": "À coller de vraies choses sur l'écran.", "ok": false, "why": "Copier-coller marche avec des contenus numériques (textes, images), pas avec des objets réels." },
+        { "t": "À éteindre l'ordinateur.", "ok": false, "why": "Pour éteindre, on utilise Démarrer > Arrêter, pas copier-coller." },
+        { "t": "À prendre des textes ou des images d'un fichier et à les coller ailleurs.", "ok": true },
+        { "t": "À enregistrer un fichier sur le bureau.", "ok": false, "why": "Pour enregistrer, on utilise la commande Enregistrer (Ctrl+S), pas copier-coller." }
+      ]
+    },
+    {
+      "id": 5,
+      "q": "Qu'est-ce que Google ?",
+      "options": [
+        { "t": "Un programme pour écrire des documents.", "ok": false, "why": "Pour écrire, on utilise Word ou Google Docs. Google est le moteur de recherche." },
+        { "t": "Un jeu pour enfants.", "ok": false, "why": "Google n'est pas un jeu : il sert à chercher des informations sur Internet." },
+        { "t": "Un moteur de recherche sur Internet.", "ok": true },
+        { "t": "Un légume.", "ok": false, "why": "On ne mange pas Google ! C'est un moteur de recherche." }
+      ]
+    },
+    {
+      "id": 6,
+      "q": "Qu'est-ce que ChatGPT ?",
+      "options": [
+        { "t": "Un site pour faire des visioconférences.", "ok": false, "why": "Pour les visioconférences, on utilise des applis comme WhatsApp, Meet ou Zoom." },
+        { "t": "Un réseau social.", "ok": false, "why": "Les réseaux sociaux sont Facebook ou Instagram. ChatGPT est une intelligence artificielle." },
+        { "t": "Un animal qui parle.", "ok": false, "why": "Pas d'animal : ChatGPT est un programme d'intelligence artificielle." },
+        { "t": "Une intelligence artificielle qui répond aux questions.", "ok": true }
+      ]
+    },
+    {
+      "id": 7,
+      "q": "Que peux-tu faire avec Google Drive ?",
+      "options": [
+        { "t": "Imprimer des documents.", "ok": false, "why": "Pour imprimer, il faut une imprimante ; Drive sert à créer, enregistrer et partager des fichiers en ligne." },
+        { "t": "Passer le permis de conduire.", "ok": false, "why": "Le permis se passe à l'auto-école, pas sur Google Drive !" },
+        { "t": "Créer des documents. Enregistrer et partager des fichiers en ligne.", "ok": true },
+        { "t": "Regarder la télévision.", "ok": false, "why": "Drive n'est pas une télé : c'est une archive en ligne pour tes fichiers." }
+      ]
+    },
+    {
+      "id": 8,
+      "q": "À quoi sert Google Docs ?",
+      "options": [
+        { "t": "À écrire des textes et à les partager en ligne.", "ok": true },
+        { "t": "À faire une visite virtuelle.", "ok": false, "why": "Les visites virtuelles se font avec Google Maps ; Docs sert à écrire." },
+        { "t": "À chercher des images.", "ok": false, "why": "Pour chercher des images, on utilise Google Images ; Docs sert à écrire des textes." },
+        { "t": "À modifier des vidéos.", "ok": false, "why": "Pour les vidéos, il faut des logiciels de montage ; Docs sert aux textes." }
+      ]
+    },
+    {
+      "id": 9,
+      "q": "Que se passe-t-il si tu cliques sur « Clic droit > Copier » ?",
+      "options": [
+        { "t": "Ça ferme le programme ouvert.", "ok": false, "why": "Pour fermer un programme, on clique sur la croix en haut à droite." },
+        { "t": "Ça copie l'élément sélectionné.", "ok": true },
+        { "t": "Ça efface tout.", "ok": false, "why": "Copier n'efface rien : pour effacer, on utilise Suppr ou Effacer." },
+        { "t": "Ça demande une pause café.", "ok": false, "why": "L'ordinateur ne fait pas de pause café ! Copier met l'élément en mémoire pour le coller." }
+      ]
+    },
+    {
+      "id": 10,
+      "q": "Lequel de ces logiciels est un navigateur ?",
+      "options": [
+        { "t": "Microsoft Word.", "ok": false, "why": "Word est un programme pour écrire des documents, pas pour naviguer." },
+        { "t": "Spotify.", "ok": false, "why": "Spotify sert à écouter de la musique." },
+        { "t": "Google Chrome.", "ok": true },
+        { "t": "BroccoloSoft.", "ok": false, "why": "BroccoloSoft n'existe pas ! Les vrais navigateurs sont Chrome, Edge, Firefox ou Safari." }
+      ]
+    },
+    {
+      "id": 11,
+      "q": "Où on branche une clé USB ?",
+      "options": [
+        { "t": "Dans le port USB de l'ordinateur.", "ok": true },
+        { "t": "Dans le chargeur.", "ok": false, "why": "Le chargeur apporte le courant ; la clé USB va dans le port USB." },
+        { "t": "Dans une prise électrique.", "ok": false, "why": "Attention : on ne branche jamais une clé USB dans une prise électrique, c'est dangereux !" },
+        { "t": "Dans l'écran.", "ok": false, "why": "L'écran n'a pas d'entrées : cherche le port USB sur le côté de l'ordinateur." }
+      ]
+    },
+    {
+      "id": 12,
+      "q": "Que fait la touche « Enter », aussi appelée « Entrée » ?",
+      "options": [
+        { "t": "Elle augmente le volume.", "ok": false, "why": "Le volume se règle avec les touches du haut-parleur ou avec l'icône en bas à droite." },
+        { "t": "Elle éteint l'ordinateur.", "ok": false, "why": "Entrée n'éteint pas l'ordinateur : elle confirme une commande ou fait un retour à la ligne." },
+        { "t": "Elle te fait entrer dans une autre dimension.", "ok": false, "why": "Pas de voyage dans l'espace ! Entrée confirme une commande ou fait un retour à la ligne." },
+        { "t": "Elle confirme ou lance une commande, ou passe à la ligne suivante.", "ok": true }
+      ]
+    },
+    {
+      "id": 13,
+      "q": "Quel symbole a en général la touche pour allumer l'ordinateur ?",
+      "options": [
+        { "t": "Un cercle avec une ligne verticale.", "ok": true },
+        { "t": "Un triangle jaune.", "ok": false, "why": "Le triangle jaune indique en général un avertissement ou un danger." },
+        { "t": "Un cœur rouge.", "ok": false, "why": "Le cœur sert pour « J'aime », pas pour allumer." },
+        { "t": "Un visage qui rit.", "ok": false, "why": "Le visage est un émoji ! L'allumage est un cercle avec une ligne verticale." }
+      ]
+    },
+    {
+      "id": 14,
+      "q": "Comment fermer un programme sur Windows ?",
+      "options": [
+        { "t": "En disant « stop » à voix haute.", "ok": false, "why": "L'ordinateur ne ferme pas les programmes si tu lui parles : utilise la croix en haut à droite." },
+        { "t": "En mettant l'ordinateur en veille.", "ok": false, "why": "La veille met l'ordinateur en pause, mais le programme reste ouvert." },
+        { "t": "En cliquant sur la croix en haut à droite.", "ok": true },
+        { "t": "En appuyant sur la touche Tab.", "ok": false, "why": "Tab sert à passer d'un champ à l'autre ou à faire des retraits dans le texte." }
+      ]
+    },
+    {
+      "id": 15,
+      "q": "Où se trouvent les fichiers téléchargés depuis Internet ?",
+      "options": [
+        { "t": "Dans le frigo numérique.", "ok": false, "why": "Le frigo numérique n'existe pas ! Les fichiers téléchargés vont dans le dossier Téléchargements." },
+        { "t": "Dans le dossier « Musique ».", "ok": false, "why": "Le dossier Musique contient les chansons ; les téléchargements vont dans le dossier Téléchargements." },
+        { "t": "Dans un tiroir près de l'ordinateur.", "ok": false, "why": "Les fichiers sont numériques : ils sont dans l'ordinateur, dans le dossier Téléchargements." },
+        { "t": "Dans le dossier « Téléchargements ».", "ok": true }
+      ]
+    },
+    {
+      "id": 16,
+      "q": "Quelle est la fonction principale de la souris ?",
+      "options": [
+        { "t": "Allumer le Wi-Fi.", "ok": false, "why": "Le Wi-Fi s'active avec l'icône en bas à droite : ce n'est pas le rôle de la souris." },
+        { "t": "Éteindre l'écran.", "ok": false, "why": "L'écran s'éteint avec son propre bouton ; la souris déplace le curseur." },
+        { "t": "Déplacer le curseur et sélectionner des objets.", "ok": true },
+        { "t": "Apprendre le yoga à l'ordinateur.", "ok": false, "why": "L'ordinateur ne fait pas de yoga ! La souris sert à déplacer le curseur et à cliquer." }
+      ]
+    },
+    {
+      "id": 17,
+      "q": "Qu'est-ce qu'un fichier PDF ?",
+      "options": [
+        { "t": "Un virus.", "ok": false, "why": "Un PDF n'est pas un virus : c'est un format de document (mais n'ouvre que les fichiers de confiance)." },
+        { "t": "Un format pour des documents lisibles sur plusieurs appareils.", "ok": true },
+        { "t": "Un programme pour écouter de la musique.", "ok": false, "why": "Pour la musique, on utilise des fichiers comme MP3 ; le PDF sert aux documents." },
+        { "t": "Un sandwich numérique farci.", "ok": false, "why": "Miam, mais non ! Le PDF est un format pour les documents." }
+      ]
+    },
+    {
+      "id": 18,
+      "q": "Si l'ordinateur ne s'allume pas, que vérifies-tu en premier ?",
+      "options": [
+        { "t": "Si tu as bien tapé ton mot de passe.", "ok": false, "why": "Le mot de passe sert après l'allumage : si l'ordinateur est éteint, ça n'a rien à voir." },
+        { "t": "Si le Wi-Fi est allumé.", "ok": false, "why": "Le Wi-Fi n'est pas nécessaire pour allumer l'ordinateur." },
+        { "t": "S'il est triste.", "ok": false, "why": "L'ordinateur n'a pas d'émotions ! Vérifie d'abord le courant ou la batterie." },
+        { "t": "S'il est branché au courant ou s'il est chargé.", "ok": true }
+      ]
+    },
+    {
+      "id": 19,
+      "q": "Que veut dire « enregistrer un fichier » ?",
+      "options": [
+        { "t": "L'imprimer.", "ok": false, "why": "Imprimer, c'est le mettre sur papier ; enregistrer, c'est le garder dans l'ordinateur." },
+        { "t": "Le protéger avec une cape.", "ok": false, "why": "Pas de super-héros ! Enregistrer, c'est mémoriser le fichier pour le retrouver plus tard." },
+        { "t": "L'envoyer par la poste.", "ok": false, "why": "Envoyer, c'est autre chose (par exemple par e-mail) ; enregistrer, c'est garder le fichier." },
+        { "t": "Le stocker dans l'ordinateur ou dans un cloud.", "ok": true }
+      ]
+    },
+    {
+      "id": 20,
+      "q": "Que veut dire faire le « logout » ou « Se déconnecter » d'un document ou d'un programme ?",
+      "options": [
+        { "t": "Se déconnecter d'un compte ou éteindre l'ordinateur.", "ok": true },
+        { "t": "Lancer un programme.", "ok": false, "why": "C'est le contraire : lancer un programme s'appelle « ouvrir » ou « démarrer »." },
+        { "t": "Détruire le portable.", "ok": false, "why": "Heureusement non ! Le logout veut dire se déconnecter de ton compte." },
+        { "t": "Perdre le contact avec la réalité.", "ok": false, "why": "Rassure-toi, la réalité reste ! Le logout veut dire se déconnecter de ton compte." }
+      ]
+    }
+  ]
+}

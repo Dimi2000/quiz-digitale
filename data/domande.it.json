@@ -1,0 +1,211 @@
+{
+  "meta": {
+    "titolo": "Gestire dati, informazioni e contenuti digitali",
+    "corso": "Addetti esperti nei servizi di ristorazione",
+    "codice": "2023_GOL3A.347",
+    "docente": "Masella Dimitri",
+    "sogliaSuperamento": 12
+  },
+  "questions": [
+    {
+      "id": 1,
+      "q": "Come si accende un computer portatile?",
+      "options": [
+        { "t": "Collegandolo a Internet.", "ok": false, "why": "Internet serve per navigare, ma non accende il computer: prima va acceso." },
+        { "t": "Premendo il pulsante di accensione.", "ok": true },
+        { "t": "Dando un colpetto sullo schermo.", "ok": false, "why": "Toccare lo schermo non accende il computer: serve il pulsante di accensione." },
+        { "t": "Offrendo un caffè alla tastiera.", "ok": false, "why": "Simpatico, ma la tastiera non beve caffè! Cerca il pulsante di accensione." }
+      ]
+    },
+    {
+      "id": 2,
+      "q": "Come si collega un computer al Wi-Fi?",
+      "options": [
+        { "t": "Attaccando un cavo USB.", "ok": false, "why": "Il Wi-Fi è senza fili: il cavo USB serve per chiavette, mouse o telefoni." },
+        { "t": "Aprendo Google Chrome.", "ok": false, "why": "Chrome serve per navigare, ma funziona solo se sei già connesso a una rete." },
+        { "t": "In basso a destra sull'icona del wifi e selezionando una rete.", "ok": true },
+        { "t": "Scrivendo la password su un foglio.", "ok": false, "why": "La password va scritta nel computer quando scegli la rete, non su un foglio." }
+      ]
+    },
+    {
+      "id": 3,
+      "q": "Come controlli se il portatile è in carica?",
+      "options": [
+        { "t": "Guardando se lo schermo è acceso.", "ok": false, "why": "Lo schermo resta acceso anche a batteria: non ti dice se sta caricando." },
+        { "t": "Guardando l'icona della batteria in basso a destra.", "ok": true },
+        { "t": "Premendo il tasto ESC.", "ok": false, "why": "ESC serve ad annullare o a uscire da una finestra, non mostra la carica." },
+        { "t": "Chiedendolo al computer.", "ok": false, "why": "Il computer te lo dice già: guarda l'icona della batteria con la spina o il fulmine." }
+      ]
+    },
+    {
+      "id": 4,
+      "q": "A cosa serve il comando \"Copia e Incolla\"?",
+      "options": [
+        { "t": "A incollare cose reali sullo schermo.", "ok": false, "why": "Copia e incolla lavora con contenuti digitali (testi, immagini), non con oggetti veri." },
+        { "t": "A spegnere il computer.", "ok": false, "why": "Per spegnere si usa Start > Arresta, non copia e incolla." },
+        { "t": "A prendere dei testi o immagini da un file e incollarli in un altro punto.", "ok": true },
+        { "t": "A salvare un file sul desktop.", "ok": false, "why": "Per salvare si usa il comando Salva (Ctrl+S), non copia e incolla." }
+      ]
+    },
+    {
+      "id": 5,
+      "q": "Che cos'è Google?",
+      "options": [
+        { "t": "Un programma per scrivere documenti.", "ok": false, "why": "Per scrivere si usano Word o Google Documenti. Google è il motore di ricerca." },
+        { "t": "Un gioco per bambini.", "ok": false, "why": "Google non è un gioco: serve a cercare informazioni su Internet." },
+        { "t": "Un motore di ricerca su Internet.", "ok": true },
+        { "t": "Un tipo di verdura.", "ok": false, "why": "Google non si mangia! È un motore di ricerca." }
+      ]
+    },
+    {
+      "id": 6,
+      "q": "Che cos'è ChatGPT?",
+      "options": [
+        { "t": "Un sito per fare videochiamate.", "ok": false, "why": "Per le videochiamate si usano app come WhatsApp, Meet o Zoom." },
+        { "t": "Un social network.", "ok": false, "why": "Social network sono Facebook o Instagram. ChatGPT è un'intelligenza artificiale." },
+        { "t": "Un animale parlante.", "ok": false, "why": "Nessun animale: ChatGPT è un programma di intelligenza artificiale." },
+        { "t": "Un'intelligenza artificiale che risponde alle domande.", "ok": true }
+      ]
+    },
+    {
+      "id": 7,
+      "q": "Cosa puoi fare con Google Drive?",
+      "options": [
+        { "t": "Stampare documenti.", "ok": false, "why": "Per stampare serve la stampante; Drive serve a creare, salvare e condividere file online." },
+        { "t": "Fare la patente.", "ok": false, "why": "La patente si prende a scuola guida, non su Google Drive!" },
+        { "t": "Creare documenti. Salvare e condividere file online.", "ok": true },
+        { "t": "Guardare la televisione.", "ok": false, "why": "Drive non è una TV: è un archivio online per i tuoi file." }
+      ]
+    },
+    {
+      "id": 8,
+      "q": "A cosa serve Google Documenti?",
+      "options": [
+        { "t": "A scrivere testi e condividerli online.", "ok": true },
+        { "t": "A fare una gita virtuale.", "ok": false, "why": "Le gite virtuali si fanno con Google Maps; Documenti serve a scrivere." },
+        { "t": "A cercare immagini.", "ok": false, "why": "Per cercare immagini si usa Google Immagini; Documenti serve a scrivere testi." },
+        { "t": "A modificare video.", "ok": false, "why": "Per i video servono programmi di montaggio; Documenti è per i testi." }
+      ]
+    },
+    {
+      "id": 9,
+      "q": "Cosa succede se premi \"Tasto Destro > Copia\"?",
+      "options": [
+        { "t": "Chiude il programma aperto.", "ok": false, "why": "Per chiudere un programma si clicca la X in alto a destra." },
+        { "t": "Copia l'elemento selezionato.", "ok": true },
+        { "t": "Cancella tutto.", "ok": false, "why": "Copia non cancella nulla: per cancellare si usa Canc o Elimina." },
+        { "t": "Chiede una pausa caffè.", "ok": false, "why": "Il computer non fa pause caffè! Copia mette l'elemento in memoria per incollarlo." }
+      ]
+    },
+    {
+      "id": 10,
+      "q": "Quale di questi è un browser?",
+      "options": [
+        { "t": "Microsoft Word.", "ok": false, "why": "Word è un programma per scrivere documenti, non per navigare." },
+        { "t": "Spotify.", "ok": false, "why": "Spotify serve ad ascoltare musica." },
+        { "t": "Google Chrome.", "ok": true },
+        { "t": "BroccoloSoft.", "ok": false, "why": "BroccoloSoft non esiste! Browser veri sono Chrome, Edge, Firefox o Safari." }
+      ]
+    },
+    {
+      "id": 11,
+      "q": "Dove si inserisce una chiavetta USB?",
+      "options": [
+        { "t": "Nella porta USB del computer.", "ok": true },
+        { "t": "Nel caricabatterie.", "ok": false, "why": "Il caricabatterie porta la corrente; la chiavetta va nella porta USB." },
+        { "t": "In una presa di corrente.", "ok": false, "why": "Attenzione: nella presa elettrica non si inserisce mai una chiavetta, è pericoloso!" },
+        { "t": "Nello schermo.", "ok": false, "why": "Lo schermo non ha ingressi: cerca la porta USB sul lato del computer." }
+      ]
+    },
+    {
+      "id": 12,
+      "q": "Cosa fa il tasto \"Enter\" anche detto \"Invio\"?",
+      "options": [
+        { "t": "Aumenta il volume.", "ok": false, "why": "Il volume si regola con i tasti con l'altoparlante o dall'icona in basso a destra." },
+        { "t": "Spegne il computer.", "ok": false, "why": "Invio non spegne il computer: conferma un comando o va a capo." },
+        { "t": "Ti fa entrare in un'altra dimensione.", "ok": false, "why": "Niente viaggi spaziali! Invio conferma un comando o va a capo." },
+        { "t": "Conferma o esegue un comando o va a capo riga.", "ok": true }
+      ]
+    },
+    {
+      "id": 13,
+      "q": "Che simbolo ha solitamente il tasto per accendere il computer?",
+      "options": [
+        { "t": "Un cerchio con una linea verticale.", "ok": true },
+        { "t": "Un triangolo giallo.", "ok": false, "why": "Il triangolo giallo di solito indica un avviso o un pericolo." },
+        { "t": "Un cuore rosso.", "ok": false, "why": "Il cuore si usa per i \"Mi piace\", non per accendere." },
+        { "t": "Una faccina che ride.", "ok": false, "why": "La faccina è un'emoji! L'accensione è un cerchio con una linea verticale." }
+      ]
+    },
+    {
+      "id": 14,
+      "q": "Come si chiude un programma su Windows?",
+      "options": [
+        { "t": "Dicendo \"stop\" ad alta voce.", "ok": false, "why": "Il computer non chiude i programmi se gli parli: usa la X in alto a destra." },
+        { "t": "Mettendo il computer in standby.", "ok": false, "why": "Lo standby mette in pausa il computer, ma il programma resta aperto." },
+        { "t": "Cliccando la X in alto a destra.", "ok": true },
+        { "t": "Premendo il tasto Tab.", "ok": false, "why": "Tab serve a spostarsi tra i campi o a fare rientri nel testo." }
+      ]
+    },
+    {
+      "id": 15,
+      "q": "Dove si trovano i file scaricati da Internet?",
+      "options": [
+        { "t": "Nel frigorifero digitale.", "ok": false, "why": "Il frigorifero digitale non esiste! I file scaricati vanno nella cartella Download." },
+        { "t": "Nella cartella \"Musica\".", "ok": false, "why": "La cartella Musica contiene le canzoni; i download vanno nella cartella Download." },
+        { "t": "In un cassetto vicino al computer.", "ok": false, "why": "I file sono digitali: stanno nel computer, nella cartella Download." },
+        { "t": "Nella cartella \"Download\".", "ok": true }
+      ]
+    },
+    {
+      "id": 16,
+      "q": "Qual è la funzione principale del mouse?",
+      "options": [
+        { "t": "Accendere il Wi-Fi.", "ok": false, "why": "Il Wi-Fi si attiva dall'icona in basso a destra: non è il compito del mouse." },
+        { "t": "Spegnere il monitor.", "ok": false, "why": "Il monitor si spegne con il suo pulsante; il mouse muove il cursore." },
+        { "t": "Muovere il cursore e selezionare oggetti.", "ok": true },
+        { "t": "Insegnare yoga al computer.", "ok": false, "why": "Il computer non fa yoga! Il mouse serve a muovere il cursore e cliccare." }
+      ]
+    },
+    {
+      "id": 17,
+      "q": "Che cos'è un file PDF?",
+      "options": [
+        { "t": "Un virus.", "ok": false, "why": "Un PDF non è un virus: è un formato di documento (ma apri solo file di cui ti fidi)." },
+        { "t": "Un formato per documenti leggibili su vari dispositivi.", "ok": true },
+        { "t": "Un programma per ascoltare musica.", "ok": false, "why": "Per la musica si usano file come MP3; il PDF è per i documenti." },
+        { "t": "Un panino digitale farcito.", "ok": false, "why": "Gnam, ma no! Il PDF è un formato per documenti." }
+      ]
+    },
+    {
+      "id": 18,
+      "q": "Se il computer non si accende, cosa controlli prima?",
+      "options": [
+        { "t": "Se hai scritto bene la password.", "ok": false, "why": "La password serve dopo l'accensione: se il computer è spento non c'entra." },
+        { "t": "Se il Wi-Fi è acceso.", "ok": false, "why": "Il Wi-Fi non serve per accendere il computer." },
+        { "t": "Se è triste.", "ok": false, "why": "Il computer non ha emozioni! Controlla prima la corrente o la batteria." },
+        { "t": "Se è collegato alla corrente o carico.", "ok": true }
+      ]
+    },
+    {
+      "id": 19,
+      "q": "Che cosa significa \"salvare un file\"?",
+      "options": [
+        { "t": "Stamparlo.", "ok": false, "why": "Stampare vuol dire metterlo su carta; salvare vuol dire conservarlo nel computer." },
+        { "t": "Proteggerlo con un mantello.", "ok": false, "why": "Niente supereroi! Salvare vuol dire memorizzare il file per ritrovarlo dopo." },
+        { "t": "Spedirlo via posta.", "ok": false, "why": "Spedire è un'altra cosa (per esempio con l'email); salvare è conservarlo." },
+        { "t": "Memorizzarlo nel computer o in un cloud.", "ok": true }
+      ]
+    },
+    {
+      "id": 20,
+      "q": "Cosa vuol dire fare il \"logout\" o \"Uscire\" da un documento o programma?",
+      "options": [
+        { "t": "Uscire da un account o spegnere il computer.", "ok": true },
+        { "t": "Accendere un programma.", "ok": false, "why": "È il contrario: accendere un programma si dice \"aprire\" o \"avviare\"." },
+        { "t": "Distruggere il portatile.", "ok": false, "why": "Per fortuna no! Fare logout significa uscire dal tuo account." },
+        { "t": "Perdere la connessione con la realtà.", "ok": false, "why": "Tranquillo, la realtà resta! Logout vuol dire uscire dal tuo account." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "meta": {
+    "titolo": "Managing data, information and digital content",
+    "corso": "Expert staff in food service",
+    "codice": "2023_GOL3A.347",
+    "docente": "Masella Dimitri",
+    "sogliaSuperamento": 12
+  },
+  "questions": [
+    {
+      "id": 1,
+      "q": "How do you turn on a laptop?",
+      "options": [
+        { "t": "By connecting it to the Internet.", "ok": false, "why": "The Internet is for browsing, but it does not turn on the computer. First it must be switched on." },
+        { "t": "By pressing the power button.", "ok": true },
+        { "t": "By tapping the screen.", "ok": false, "why": "Touching the screen does not turn on the computer. You need the power button." },
+        { "t": "By offering a coffee to the keyboard.", "ok": false, "why": "Nice idea, but the keyboard does not drink coffee! Look for the power button." }
+      ]
+    },
+    {
+      "id": 2,
+      "q": "How do you connect a computer to Wi-Fi?",
+      "options": [
+        { "t": "By plugging in a USB cable.", "ok": false, "why": "Wi-Fi is wireless. The USB cable is for USB sticks, mice or phones." },
+        { "t": "By opening Google Chrome.", "ok": false, "why": "Chrome is for browsing, but it only works if you are already connected to a network." },
+        { "t": "At the bottom right, on the Wi-Fi icon, and by selecting a network.", "ok": true },
+        { "t": "By writing the password on a sheet of paper.", "ok": false, "why": "You type the password into the computer when you choose the network, not on a sheet of paper." }
+      ]
+    },
+    {
+      "id": 3,
+      "q": "How do you check if the laptop is charging?",
+      "options": [
+        { "t": "By looking if the screen is on.", "ok": false, "why": "The screen stays on when it runs on battery. It does not tell you if it is charging." },
+        { "t": "By looking at the battery icon at the bottom right.", "ok": true },
+        { "t": "By pressing the ESC key.", "ok": false, "why": "ESC is used to cancel or to close a window. It does not show the charge." },
+        { "t": "By asking the computer.", "ok": false, "why": "The computer already tells you: look at the battery icon with the plug or the lightning bolt." }
+      ]
+    },
+    {
+      "id": 4,
+      "q": "What is the \"Copy and Paste\" command for?",
+      "options": [
+        { "t": "To paste real objects on the screen.", "ok": false, "why": "Copy and paste works with digital content (texts, images), not with real objects." },
+        { "t": "To turn off the computer.", "ok": false, "why": "To turn off, use Start > Shut down, not copy and paste." },
+        { "t": "To take texts or images from a file and paste them in another place.", "ok": true },
+        { "t": "To save a file on the desktop.", "ok": false, "why": "To save, use the Save command (Ctrl+S), not copy and paste." }
+      ]
+    },
+    {
+      "id": 5,
+      "q": "What is Google?",
+      "options": [
+        { "t": "A program for writing documents.", "ok": false, "why": "To write, people use Word or Google Docs. Google is the search engine." },
+        { "t": "A game for children.", "ok": false, "why": "Google is not a game. It is used to search for information on the Internet." },
+        { "t": "A search engine on the Internet.", "ok": true },
+        { "t": "A type of vegetable.", "ok": false, "why": "You cannot eat Google! It is a search engine." }
+      ]
+    },
+    {
+      "id": 6,
+      "q": "What is ChatGPT?",
+      "options": [
+        { "t": "A website for video calls.", "ok": false, "why": "For video calls, people use apps like WhatsApp, Meet or Zoom." },
+        { "t": "A social network.", "ok": false, "why": "Social networks are Facebook or Instagram. ChatGPT is an artificial intelligence." },
+        { "t": "A talking animal.", "ok": false, "why": "No animal! ChatGPT is an artificial intelligence program." },
+        { "t": "An artificial intelligence that answers questions.", "ok": true }
+      ]
+    },
+    {
+      "id": 7,
+      "q": "What can you do with Google Drive?",
+      "options": [
+        { "t": "Print documents.", "ok": false, "why": "To print you need a printer. Drive is used to create, save and share files online." },
+        { "t": "Get a driving licence.", "ok": false, "why": "You get a driving licence at a driving school, not on Google Drive!" },
+        { "t": "Create documents. Save and share files online.", "ok": true },
+        { "t": "Watch television.", "ok": false, "why": "Drive is not a TV. It is an online storage place for your files." }
+      ]
+    },
+    {
+      "id": 8,
+      "q": "What is Google Docs for?",
+      "options": [
+        { "t": "To write texts and share them online.", "ok": true },
+        { "t": "To go on a virtual trip.", "ok": false, "why": "Virtual trips are made with Google Maps. Docs is for writing." },
+        { "t": "To search for images.", "ok": false, "why": "To search for images, use Google Images. Docs is for writing texts." },
+        { "t": "To edit videos.", "ok": false, "why": "For videos you need editing programs. Docs is for texts." }
+      ]
+    },
+    {
+      "id": 9,
+      "q": "What happens if you press \"Right click > Copy\"?",
+      "options": [
+        { "t": "It closes the open program.", "ok": false, "why": "To close a program, click the X at the top right." },
+        { "t": "It copies the selected item.", "ok": true },
+        { "t": "It deletes everything.", "ok": false, "why": "Copy does not delete anything. To delete, use Del or Delete." },
+        { "t": "It asks for a coffee break.", "ok": false, "why": "The computer does not take coffee breaks! Copy puts the item in memory so you can paste it." }
+      ]
+    },
+    {
+      "id": 10,
+      "q": "Which of these is a browser?",
+      "options": [
+        { "t": "Microsoft Word.", "ok": false, "why": "Word is a program for writing documents, not for browsing." },
+        { "t": "Spotify.", "ok": false, "why": "Spotify is used to listen to music." },
+        { "t": "Google Chrome.", "ok": true },
+        { "t": "BroccoloSoft.", "ok": false, "why": "BroccoloSoft does not exist! Real browsers are Chrome, Edge, Firefox or Safari." }
+      ]
+    },
+    {
+      "id": 11,
+      "q": "Where do you plug in a USB stick?",
+      "options": [
+        { "t": "In the USB port of the computer.", "ok": true },
+        { "t": "In the charger.", "ok": false, "why": "The charger brings electricity. The USB stick goes in the USB port." },
+        { "t": "In a power socket.", "ok": false, "why": "Warning: never put a USB stick in a power socket. It is dangerous!" },
+        { "t": "In the screen.", "ok": false, "why": "The screen has no inputs. Look for the USB port on the side of the computer." }
+      ]
+    },
+    {
+      "id": 12,
+      "q": "What does the \"Enter\" key do?",
+      "options": [
+        { "t": "It turns up the volume.", "ok": false, "why": "You change the volume with the speaker keys or with the icon at the bottom right." },
+        { "t": "It turns off the computer.", "ok": false, "why": "Enter does not turn off the computer. It confirms a command or starts a new line." },
+        { "t": "It takes you to another dimension.", "ok": false, "why": "No space travel! Enter confirms a command or starts a new line." },
+        { "t": "It confirms or runs a command, or starts a new line.", "ok": true }
+      ]
+    },
+    {
+      "id": 13,
+      "q": "What symbol is usually on the key that turns on the computer?",
+      "options": [
+        { "t": "A circle with a vertical line.", "ok": true },
+        { "t": "A yellow triangle.", "ok": false, "why": "A yellow triangle usually means a warning or a danger." },
+        { "t": "A red heart.", "ok": false, "why": "The heart is used for \"Like\", not to turn on." },
+        { "t": "A smiling face.", "ok": false, "why": "The smiley is an emoji! The power symbol is a circle with a vertical line." }
+      ]
+    },
+    {
+      "id": 14,
+      "q": "How do you close a program on Windows?",
+      "options": [
+        { "t": "By saying \"stop\" out loud.", "ok": false, "why": "The computer does not close programs if you talk to it. Use the X at the top right." },
+        { "t": "By putting the computer in standby.", "ok": false, "why": "Standby pauses the computer, but the program stays open." },
+        { "t": "By clicking the X at the top right.", "ok": true },
+        { "t": "By pressing the Tab key.", "ok": false, "why": "Tab is used to move between fields or to indent text." }
+      ]
+    },
+    {
+      "id": 15,
+      "q": "Where are files downloaded from the Internet?",
+      "options": [
+        { "t": "In the digital fridge.", "ok": false, "why": "The digital fridge does not exist! Downloaded files go in the Download folder." },
+        { "t": "In the \"Music\" folder.", "ok": false, "why": "The Music folder has songs. Downloads go in the Download folder." },
+        { "t": "In a drawer near the computer.", "ok": false, "why": "Files are digital. They are in the computer, in the Download folder." },
+        { "t": "In the \"Download\" folder.", "ok": true }
+      ]
+    },
+    {
+      "id": 16,
+      "q": "What is the main function of the mouse?",
+      "options": [
+        { "t": "Turning on the Wi-Fi.", "ok": false, "why": "You turn on Wi-Fi from the icon at the bottom right. That is not the job of the mouse." },
+        { "t": "Turning off the monitor.", "ok": false, "why": "You turn off the monitor with its button. The mouse moves the cursor." },
+        { "t": "Moving the cursor and selecting objects.", "ok": true },
+        { "t": "Teaching yoga to the computer.", "ok": false, "why": "The computer does not do yoga! The mouse moves the cursor and clicks." }
+      ]
+    },
+    {
+      "id": 17,
+      "q": "What is a PDF file?",
+      "options": [
+        { "t": "A virus.", "ok": false, "why": "A PDF is not a virus. It is a document format (but only open files you trust)." },
+        { "t": "A format for documents that can be read on different devices.", "ok": true },
+        { "t": "A program for listening to music.", "ok": false, "why": "For music, people use files like MP3. PDF is for documents." },
+        { "t": "A digital sandwich with a filling.", "ok": false, "why": "Yum, but no! PDF is a format for documents." }
+      ]
+    },
+    {
+      "id": 18,
+      "q": "If the computer does not turn on, what do you check first?",
+      "options": [
+        { "t": "If you typed the password correctly.", "ok": false, "why": "The password is needed after switching on. If the computer is off, it does not matter." },
+        { "t": "If the Wi-Fi is on.", "ok": false, "why": "Wi-Fi is not needed to turn on the computer." },
+        { "t": "If it is sad.", "ok": false, "why": "Computers have no feelings! First check the power or the battery." },
+        { "t": "If it is connected to the power or charged.", "ok": true }
+      ]
+    },
+    {
+      "id": 19,
+      "q": "What does \"saving a file\" mean?",
+      "options": [
+        { "t": "Printing it.", "ok": false, "why": "Printing means putting it on paper. Saving means keeping it in the computer." },
+        { "t": "Protecting it with a cape.", "ok": false, "why": "No superheroes! Saving means storing the file so you can find it later." },
+        { "t": "Sending it by post.", "ok": false, "why": "Sending is something else (for example by email). Saving means keeping it." },
+        { "t": "Storing it in the computer or in a cloud.", "ok": true }
+      ]
+    },
+    {
+      "id": 20,
+      "q": "What does it mean to \"log out\" of a document or program?",
+      "options": [
+        { "t": "To leave an account or turn off the computer.", "ok": true },
+        { "t": "To open a program.", "ok": false, "why": "It is the opposite: to start a program, we say \"open\" or \"launch\"." },
+        { "t": "To destroy the laptop.", "ok": false, "why": "Luckily not! Logging out means leaving your account." },
+        { "t": "To lose the connection with reality.", "ok": false, "why": "Relax, reality stays! Logging out means leaving your account." }
+      ]
+    }
+  ]
+}
