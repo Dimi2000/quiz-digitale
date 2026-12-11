@@ -136,6 +136,119 @@ export const VISUALS = {
     <g class="s a exit"><path d="M138 40h-14a4 4 0 0 0-4 4v32a4 4 0 0 0 4 4h14"/><path d="M134 60h40M164 50l10 10-10 10"/></g>`),
 };
 
+// ---- grafiche 21-50 ----
+const ARR = '<svg viewBox="0 0 24 24"><path class="s" d="M4 12h15M13 6l6 6-6 6"/></svg>';
+const ICO = {
+  print: '<path class="s" d="M7 9V3h10v6M7 17H4v-7h16v7h-3M7 14h10v7H7z"/>',
+  undo: '<path class="s" d="M9 6L4 11l5 5M4 11h10a5 5 0 0 1 0 10h-4"/>',
+  all: '<rect class="s" x="3" y="3" width="18" height="18" rx="2" stroke-dasharray="3 3"/><path class="s" d="M7 9h10M7 13h10M7 17h6"/>',
+  cut: '<circle class="s" cx="6" cy="6" r="2.5"/><circle class="s" cx="6" cy="18" r="2.5"/><path class="s" d="M8 7.5L20 18M8 16.5L20 6"/>',
+  crop: '<path class="s" d="M6 3v13a2 2 0 0 0 2 2h13M3 6h13a2 2 0 0 1 2 2v13"/>',
+  zoom: '<circle class="s" cx="10" cy="10" r="6"/><path class="s" d="M15 15l5 5M10 7v6M7 10h6"/>',
+};
+const keysHtml = (a) => a.map(kbd).join('<i>+</i>');
+const keyflow = (a, ic) =>
+  `<div class="flow"><div class="step"><span>${keysHtml(a)}</span></div><div class="arr">${ARR}</div>` +
+  `<div class="step tiles"><div class="tile"><svg viewBox="0 0 24 24">${ICO[ic]}</svg></div></div></div>`;
+const cloudP = (x, y, k = 1) =>
+  `<path class="s" transform="translate(${x} ${y}) scale(${k})" d="M-22 10a11 11 0 0 1-1-22A16 16 0 0 1 8-16 13 13 0 0 1 22 10z"/>`;
+const addrBar = (inner) =>
+  `<rect class="f s" x="16" y="30" width="208" height="40" rx="20"/>${inner}`;
+const person = (x, y, r = 7) =>
+  `<g class="s"><circle cx="${x}" cy="${y}" r="${r}"/><path d="M${x - r * 1.6} ${y + r * 2.6}q${r * 1.6}-${r * 2.4} ${r * 3.2} 0"/></g>`;
+const gridCells = (x, y, cw, ch, c, r) => {
+  let o = '';
+  for (let i = 0; i <= c; i++) o += `M${x + i * cw} ${y}v${r * ch}`;
+  for (let j = 0; j <= r; j++) o += `M${x} ${y + j * ch}h${c * cw}`;
+  return `<path class="s" stroke-width="1" d="${o}"/>`;
+};
+
+Object.assign(VISUALS, {
+  21: () => svg(`<rect class="f s" x="30" y="26" width="180" height="40" rx="12"/>
+    ${[52, 70, 88, 106, 124, 142].map((x) => `<circle class="ink" cx="${x}" cy="46" r="4"/>`).join('')}
+    <g class="s a" transform="translate(186 46)"><path d="M0-10l9 3v7q0 8-9 11-9-3-9-11v-7z"/><path d="M-4 0l3 3 6-6"/></g>
+    <rect class="af" x="30" y="84" width="40" height="8" rx="4"/><rect class="af" x="74" y="84" width="40" height="8" rx="4"/><rect class="af" x="118" y="84" width="40" height="8" rx="4"/><rect class="soft" x="162" y="84" width="48" height="8" rx="4"/>`),
+  22: () => svg(`<rect class="f s" x="12" y="38" width="216" height="44" rx="22"/>
+    <rect class="f" x="30" y="56" width="56" height="8" rx="4"/>
+    ${ring(110, 60, 17)}<circle class="af" cx="110" cy="60" r="15"/><text x="110" y="68" text-anchor="middle" font-size="21" font-weight="700" fill="#fff">@</text>
+    <rect class="f" x="138" y="56" width="70" height="8" rx="4"/>`),
+  23: () => svg(`<rect class="f s" x="50" y="34" width="110" height="72" rx="8"/><path class="s" d="M50 40l55 36 55-36"/>
+    <g transform="translate(160 36)"><path class="f s a" d="M0-22l22 40h-44z" /><path class="s a" d="M0-9v14M0 10v1"/></g>
+    <path class="s a hookl" d="M196 70q12 0 12 14t-14 14" stroke-dasharray="3 4"/>`),
+  24: () => svg(`${cloudP(120, 52, 1.1)}<g class="s a dl" style="animation-direction:reverse"><path d="M120 108V62M106 76l14-14 14 14"/></g>`),
+  25: () => svg(`${cloudP(120, 42, 1.2)}
+    <path class="s" stroke-dasharray="3 4" d="M100 62L56 92M140 62l44 30"/>
+    <rect class="f s" x="30" y="86" width="50" height="30" rx="3"/><rect class="f s" x="170" y="76" width="24" height="42" rx="4"/>
+    <circle class="ring" cx="120" cy="42" r="12"/>`),
+  26: () => svg(`<path class="f s" d="M40 40a6 6 0 0 1 6-6h40l10 12h98a6 6 0 0 1 6 6v52a6 6 0 0 1-6 6H46a6 6 0 0 1-6-6z"/>
+    ${docIcon(88, 78)}${docIcon(124, 78)}${docIcon(160, 78)}`),
+  27: () => svg(`<rect class="f s" x="40" y="12" width="160" height="96" rx="4"/>
+    <rect class="soft" x="41" y="13" width="158" height="20" rx="3"/>
+    ${gridCells(40, 12, 40, 24, 4, 4)}
+    <rect class="hl" x="81" y="37" width="38" height="22"/><rect class="s a" x="80" y="36" width="40" height="24"/>
+    <text x="100" y="52" text-anchor="middle" font-size="12" font-weight="700" fill="#18181b">24</text>
+    <rect class="af" x="124" y="85" width="72" height="18" opacity=".15"/><text x="160" y="98" text-anchor="middle" font-size="12" font-weight="700" fill="#2563eb">Σ</text>`),
+  28: () => keyflow(['Ctrl', 'P'], 'print'),
+  29: () => keyflow(['Ctrl', 'Z'], 'undo'),
+  30: () => keyflow(['Ctrl', 'A'], 'all'),
+  31: () => keyflow(['Ctrl', 'X'], 'cut'),
+  32: () => svg(`<g class="dl"><g transform="translate(120 20)">${docIcon(0, 0)}</g></g>
+    <path class="f s" d="M82 54h76l-6 54a6 6 0 0 1-6 5H94a6 6 0 0 1-6-5z"/><path class="s" d="M76 54h88M108 54v-6h24v6M106 68v34M120 68v34M134 68v34" />`),
+  33: () => svg(`${addrBar('')}${ring(120, 50, 0)}
+    <rect class="hl" x="28" y="38" width="184" height="24" rx="12"/>
+    <text x="48" y="55" font-size="13" fill="#18181b" font-family="ui-monospace,monospace">www.google.it</text>
+    <rect class="caret-svg" x="146" y="42" width="2" height="16"/>
+    <g class="s a" transform="translate(196 50)"><circle r="5"/><path d="M4 4l5 5"/></g>`),
+  34: () => svg(`${addrBar('')}<rect class="hl" x="26" y="38" width="188" height="24" rx="12"/>
+    ${ring(48, 50, 13)}<g class="s a" transform="translate(48 50)"><rect x="-5" y="-1" width="10" height="8" rx="1.5"/><path d="M-3-1v-3a3 3 0 0 1 6 0v3"/></g>
+    <text x="66" y="55" font-size="13" fill="#18181b" font-family="ui-monospace,monospace"><tspan fill="#16a34a" font-weight="700">https</tspan>://sito.it</text>`),
+  35: () => svg(`${[0, 1, 2].map((i) => `<g transform="translate(${22 + i * 68} 22)"><rect class="f s" width="58" height="56" rx="8"/><rect class="f" x="8" y="10" width="42" height="5" rx="2"/><rect class="f" x="8" y="21" width="30" height="5" rx="2"/><g class="s a" transform="translate(29 42)"><circle r="7"/><path d="M-3 0l2.5 2.5L3.5-2"/></g></g>`).join('')}
+    <g class="s a" transform="translate(120 98)"><circle r="9"/><path d="M7 7l9 9"/></g>`),
+  36: () => svg(`<rect class="f s" x="84" y="54" width="72" height="52" rx="8"/><path class="s" d="M98 54V40a22 22 0 0 1 44 0v14"/>
+    <circle class="af" cx="120" cy="78" r="6"/><path class="s a" d="M120 84v10"/>${ring(120, 78, 16)}`),
+  37: () => svg(`<g transform="translate(40 60)">${docIcon(0, 0)}</g>
+    <path class="s a" d="M70 60h28M92 54l6 6-6 6"/>
+    <g transform="translate(135 52)"><rect class="f s" x="-14" y="-20" width="30" height="38" rx="3"/><g transform="translate(6 8)">${docIcon(0, 0)}</g></g>
+    ${cloudP(196, 62, .7)}`),
+  38: () => svg(`${ring(120, 60, 34)}<path class="f s" d="M120 22l32 11v26q0 24-32 38-32-14-32-38V33z"/><path class="s a" d="M104 60l11 11 21-22" stroke-width="3"/>`),
+  39: () => svg(`<path class="s" d="M64 76V64a56 56 0 0 1 112 0v12"/><rect class="f s" x="52" y="74" width="22" height="34" rx="7"/><rect class="f s" x="166" y="74" width="22" height="34" rx="7"/>
+    <circle class="ring" cx="120" cy="62" r="20"/><circle class="af" cx="120" cy="62" r="18"/><path d="M114 54l12 12-6 6V50l6 6-12 12" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>`),
+  40: () => svg(`<g transform="translate(60 48)">${docIcon(0, 0)}<rect class="f s" x="-18" y="-24" width="36" height="48" rx="4" opacity="0"/></g>
+    <rect class="af" x="96" y="44" width="76" height="30" rx="15"/><g stroke="#fff" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="translate(116 59)"><circle cx="-4" cy="0" r="2.5"/><circle cx="6" cy="-6" r="2.5"/><circle cx="6" cy="6" r="2.5"/><path d="M-2-1l6-4M-2 1l6 4"/></g>
+    <text x="144" y="64" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">· · ·</text>${ring(134, 59, 24)}
+    ${person(196, 52, 6)}<rect class="f" x="168" y="94" width="56" height="8" rx="4"/>`),
+  41: () => svg(`<rect class="f s" x="28" y="10" width="184" height="86" rx="8"/>
+    ${[[78, 40], [162, 40], [78, 72], [162, 72]].map(([x, y]) => `<rect class="soft" x="${x - 34}" y="${y - 22}" width="68" height="40" rx="5"/>${person(x, y - 8, 5)}`).join('')}
+    <circle class="af" cx="108" cy="106" r="7"/><circle class="f s" cx="132" cy="106" r="7"/>`),
+  42: () => keyflow(['Win', 'Shift', 'S'], 'crop'),
+  43: () => svg(`<rect class="f s" x="80" y="6" width="80" height="108" rx="12"/>
+    ${[0, 1, 2].flatMap((r) => [0, 1, 2].map((c) => `<rect class="${r === 0 && c === 1 ? 'af' : 'soft'}" x="${90 + c * 24}" y="${22 + r * 28}" width="18" height="18" rx="5"/>`)).join('')}`),
+  44: () => svg(`<g class="s a" transform="translate(120 48)"><g class="spin"><path d="M-18 0a18 18 0 0 1 30-13M18 0a18 18 0 0 1-30 13"/><path d="M12-20v8h-8M-12 20v-8h8"/></g></g>
+    <rect class="soft" x="60" y="92" width="120" height="8" rx="4"/><rect class="af" x="60" y="92" width="78" height="8" rx="4"/>`),
+  45: () => svg(`<rect class="f s" x="30" y="12" width="180" height="96" rx="4"/>${gridCells(30, 12, 45, 24, 4, 4)}
+    <rect class="hl" x="76" y="37" width="43" height="22"/><rect class="s a" x="75" y="36" width="45" height="24"/>
+    <rect class="af" x="84" y="62" width="30" height="16" rx="4"/><text x="99" y="74" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">B2</text>`),
+  46: () => `<div class="flow"><div class="step"><span>${kbd('Shift ⇧')}<i>+</i>${kbd('a')}</span></div><div class="arr">${ARR}</div><div class="step"><span>${kbd('A')}</span></div></div>`,
+  47: () => keyflow(['Ctrl', '+'], 'zoom'),
+  48: () => svg(`<rect class="f s" x="34" y="22" width="172" height="86" rx="10"/>
+    <circle class="soft s" cx="76" cy="58" r="16"/><path class="s" d="M62 86q14-18 28 0"/>
+    <rect class="f" x="106" y="42" width="80" height="7" rx="3"/><rect class="f" x="106" y="56" width="56" height="7" rx="3"/>
+    ${[110, 126, 142, 158, 174].map((x) => `<circle class="ink" cx="${x}" cy="84" r="3"/>`).join('')}
+    <g class="s a" transform="translate(200 26)"><circle r="14" class="af" stroke="none"/><rect x="-5" y="-2" width="10" height="8" rx="1.5" style="stroke:#fff"/><path d="M-3-2v-3a3 3 0 0 1 6 0v3" style="stroke:#fff"/></g>`),
+  49: () => svg(`<rect class="f s" x="50" y="8" width="104" height="82" rx="8"/><rect class="soft" x="58" y="16" width="88" height="48" rx="4"/>
+    <path class="s" d="M66 58l20-20 14 14 10-10 22 20"/><circle class="s" cx="128" cy="30" r="4"/>
+    <g class="s a" transform="translate(182 34)"><circle r="14"/><ellipse rx="6" ry="14"/><path d="M-14 0h28"/></g>
+    ${person(70, 108, 4)}${person(100, 108, 4)}${person(130, 108, 4)}${person(160, 108, 4)}${person(190, 108, 4)}`),
+  50: () => {
+    const q = [[0, 0], [1, 0], [2, 0], [0, 1], [2, 1], [0, 2], [1, 2], [2, 2]];
+    const finder = (x, y) => `<rect class="s" x="${x}" y="${y}" width="22" height="22" rx="3" stroke-width="3"/><rect class="ink" x="${x + 6}" y="${y + 6}" width="10" height="10" rx="1"/>`;
+    const dots = [[56, 8], [68, 20], [44, 32], [56, 44], [68, 56], [32, 56], [44, 68], [80, 44], [80, 68], [56, 68], [20, 44], [32, 20]];
+    return svg(`<rect class="f s" x="70" y="2" width="100" height="116" rx="12"/><g transform="translate(78 14)">${finder(0, 0)}${finder(64, 0)}${finder(0, 64)}
+      ${dots.map(([x, y]) => `<rect class="ink" x="${x}" y="${y}" width="8" height="8" rx="1"/>`).join('')}</g>
+      <rect class="af scan" x="76" y="20" width="88" height="3" rx="1.5"/>`);
+  },
+});
+
 // Trasforma i token [[Ctrl]] del testo in chip tastiera (testo già sicuro: lo scappiamo prima).
 export function richText(s) {
   const esc = s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));

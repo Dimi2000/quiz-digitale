@@ -44,6 +44,7 @@ const S = {
   best: +localStorage.getItem('best') || 0,
 };
 
+const TEST_SIZE = 20;
 const qById = (id) => questions().find((q) => q.id === id);
 
 function updateStats() {
@@ -54,7 +55,7 @@ function updateStats() {
 
 function startTest() {
   S.mode = 'test';
-  S.queue = questions().map((q) => q.id);
+  S.queue = shuffle(questions().map((q) => q.id)).slice(0, TEST_SIZE); // 20 domande a caso dal banco
   S.total = S.queue.length;
   S.pos = 0;
   S.firstTry = {};
@@ -162,7 +163,7 @@ function renderHome() {
       el('h1', {}, t('appTitle')),
       el('p', { class: 'sub' }, t('subtitle')),
       el('p', { class: 'goal' }, t('goal')),
-      S.best ? el('p', { class: 'muted' }, `${t('best')}: ${S.best}/${questions().length}`) : '',
+      S.best ? el('p', { class: 'muted' }, `${t('best')}: ${S.best}/${TEST_SIZE}`) : '',
       el('button', { class: 'btn primary big', type: 'button', onclick: startTest }, t('start'))
     )
   );

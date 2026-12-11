@@ -11,200 +11,1250 @@
       "id": 1,
       "q": "How do you turn on a laptop?",
       "options": [
-        { "t": "By connecting it to the Internet.", "ok": false, "why": "The Internet is for browsing, but it does not turn on the computer. First it must be switched on." },
-        { "t": "By pressing the power button.", "ok": true },
-        { "t": "By tapping the screen.", "ok": false, "why": "Touching the screen does not turn on the computer. You need the power button." },
-        { "t": "By offering a coffee to the keyboard.", "ok": false, "why": "Nice idea, but the keyboard does not drink coffee! Look for the power button." }
+        {
+          "t": "By connecting it to the Internet.",
+          "ok": false,
+          "why": "The Internet is for browsing, but it does not turn on the computer. First it must be switched on."
+        },
+        {
+          "t": "By pressing the power button.",
+          "ok": true
+        },
+        {
+          "t": "By tapping the screen.",
+          "ok": false,
+          "why": "Touching the screen does not turn on the computer. You need the power button."
+        },
+        {
+          "t": "By offering a coffee to the keyboard.",
+          "ok": false,
+          "why": "Nice idea, but the keyboard does not drink coffee! Look for the power button."
+        }
       ]
     },
     {
       "id": 2,
       "q": "How do you connect a computer to Wi-Fi?",
       "options": [
-        { "t": "By plugging in a USB cable.", "ok": false, "why": "Wi-Fi is wireless. The USB cable is for USB sticks, mice or phones." },
-        { "t": "By opening Google Chrome.", "ok": false, "why": "Chrome is for browsing, but it only works if you are already connected to a network." },
-        { "t": "At the bottom right, on the Wi-Fi icon, and by selecting a network.", "ok": true },
-        { "t": "By writing the password on a sheet of paper.", "ok": false, "why": "You type the password into the computer when you choose the network, not on a sheet of paper." }
+        {
+          "t": "By plugging in a USB cable.",
+          "ok": false,
+          "why": "Wi-Fi is wireless. The USB cable is for USB sticks, mice or phones."
+        },
+        {
+          "t": "By opening Google Chrome.",
+          "ok": false,
+          "why": "Chrome is for browsing, but it only works if you are already connected to a network."
+        },
+        {
+          "t": "At the bottom right, on the Wi-Fi icon, and by selecting a network.",
+          "ok": true
+        },
+        {
+          "t": "By writing the password on a sheet of paper.",
+          "ok": false,
+          "why": "You type the password into the computer when you choose the network, not on a sheet of paper."
+        }
       ]
     },
     {
       "id": 3,
       "q": "How do you check if the laptop is charging?",
       "options": [
-        { "t": "By looking if the screen is on.", "ok": false, "why": "The screen stays on when it runs on battery. It does not tell you if it is charging." },
-        { "t": "By looking at the battery icon at the bottom right.", "ok": true },
-        { "t": "By pressing the ESC key.", "ok": false, "why": "ESC is used to cancel or to close a window. It does not show the charge." },
-        { "t": "By asking the computer.", "ok": false, "why": "The computer already tells you: look at the battery icon with the plug or the lightning bolt." }
+        {
+          "t": "By looking if the screen is on.",
+          "ok": false,
+          "why": "The screen stays on when it runs on battery. It does not tell you if it is charging."
+        },
+        {
+          "t": "By looking at the battery icon at the bottom right.",
+          "ok": true
+        },
+        {
+          "t": "By pressing the ESC key.",
+          "ok": false,
+          "why": "ESC is used to cancel or to close a window. It does not show the charge."
+        },
+        {
+          "t": "By asking the computer.",
+          "ok": false,
+          "why": "The computer already tells you: look at the battery icon with the plug or the lightning bolt."
+        }
       ]
     },
     {
       "id": 4,
       "q": "What is the \"Copy and Paste\" command for?",
       "options": [
-        { "t": "To paste real objects on the screen.", "ok": false, "why": "Copy and paste works with digital content (texts, images), not with real objects." },
-        { "t": "To turn off the computer.", "ok": false, "why": "To turn off, use Start > Shut down, not copy and paste." },
-        { "t": "To take texts or images from a file and paste them in another place.", "ok": true },
-        { "t": "To save a file on the desktop.", "ok": false, "why": "To save, use the Save command (Ctrl+S), not copy and paste." }
+        {
+          "t": "To paste real objects on the screen.",
+          "ok": false,
+          "why": "Copy and paste works with digital content (texts, images), not with real objects."
+        },
+        {
+          "t": "To turn off the computer.",
+          "ok": false,
+          "why": "To turn off, use Start > Shut down, not copy and paste."
+        },
+        {
+          "t": "To take texts or images from a file and paste them in another place.",
+          "ok": true
+        },
+        {
+          "t": "To save a file on the desktop.",
+          "ok": false,
+          "why": "To save, use the Save command (Ctrl+S), not copy and paste."
+        }
       ]
     },
     {
       "id": 5,
       "q": "What is Google?",
       "options": [
-        { "t": "A program for writing documents.", "ok": false, "why": "To write, people use Word or Google Docs. Google is the search engine." },
-        { "t": "A game for children.", "ok": false, "why": "Google is not a game. It is used to search for information on the Internet." },
-        { "t": "A search engine on the Internet.", "ok": true },
-        { "t": "A type of vegetable.", "ok": false, "why": "You cannot eat Google! It is a search engine." }
+        {
+          "t": "A program for writing documents.",
+          "ok": false,
+          "why": "To write, people use Word or Google Docs. Google is the search engine."
+        },
+        {
+          "t": "A game for children.",
+          "ok": false,
+          "why": "Google is not a game. It is used to search for information on the Internet."
+        },
+        {
+          "t": "A search engine on the Internet.",
+          "ok": true
+        },
+        {
+          "t": "A type of vegetable.",
+          "ok": false,
+          "why": "You cannot eat Google! It is a search engine."
+        }
       ]
     },
     {
       "id": 6,
       "q": "What is ChatGPT?",
       "options": [
-        { "t": "A website for video calls.", "ok": false, "why": "For video calls, people use apps like WhatsApp, Meet or Zoom." },
-        { "t": "A social network.", "ok": false, "why": "Social networks are Facebook or Instagram. ChatGPT is an artificial intelligence." },
-        { "t": "A talking animal.", "ok": false, "why": "No animal! ChatGPT is an artificial intelligence program." },
-        { "t": "An artificial intelligence that answers questions.", "ok": true }
+        {
+          "t": "A website for video calls.",
+          "ok": false,
+          "why": "For video calls, people use apps like WhatsApp, Meet or Zoom."
+        },
+        {
+          "t": "A social network.",
+          "ok": false,
+          "why": "Social networks are Facebook or Instagram. ChatGPT is an artificial intelligence."
+        },
+        {
+          "t": "A talking animal.",
+          "ok": false,
+          "why": "No animal! ChatGPT is an artificial intelligence program."
+        },
+        {
+          "t": "An artificial intelligence that answers questions.",
+          "ok": true
+        }
       ]
     },
     {
       "id": 7,
       "q": "What can you do with Google Drive?",
       "options": [
-        { "t": "Print documents.", "ok": false, "why": "To print you need a printer. Drive is used to create, save and share files online." },
-        { "t": "Get a driving licence.", "ok": false, "why": "You get a driving licence at a driving school, not on Google Drive!" },
-        { "t": "Create documents. Save and share files online.", "ok": true },
-        { "t": "Watch television.", "ok": false, "why": "Drive is not a TV. It is an online storage place for your files." }
+        {
+          "t": "Print documents.",
+          "ok": false,
+          "why": "To print you need a printer. Drive is used to create, save and share files online."
+        },
+        {
+          "t": "Get a driving licence.",
+          "ok": false,
+          "why": "You get a driving licence at a driving school, not on Google Drive!"
+        },
+        {
+          "t": "Create documents. Save and share files online.",
+          "ok": true
+        },
+        {
+          "t": "Watch television.",
+          "ok": false,
+          "why": "Drive is not a TV. It is an online storage place for your files."
+        }
       ]
     },
     {
       "id": 8,
       "q": "What is Google Docs for?",
       "options": [
-        { "t": "To write texts and share them online.", "ok": true },
-        { "t": "To go on a virtual trip.", "ok": false, "why": "Virtual trips are made with Google Maps. Docs is for writing." },
-        { "t": "To search for images.", "ok": false, "why": "To search for images, use Google Images. Docs is for writing texts." },
-        { "t": "To edit videos.", "ok": false, "why": "For videos you need editing programs. Docs is for texts." }
+        {
+          "t": "To write texts and share them online.",
+          "ok": true
+        },
+        {
+          "t": "To go on a virtual trip.",
+          "ok": false,
+          "why": "Virtual trips are made with Google Maps. Docs is for writing."
+        },
+        {
+          "t": "To search for images.",
+          "ok": false,
+          "why": "To search for images, use Google Images. Docs is for writing texts."
+        },
+        {
+          "t": "To edit videos.",
+          "ok": false,
+          "why": "For videos you need editing programs. Docs is for texts."
+        }
       ]
     },
     {
       "id": 9,
       "q": "What happens if you press \"Right click > Copy\"?",
       "options": [
-        { "t": "It closes the open program.", "ok": false, "why": "To close a program, click the X at the top right." },
-        { "t": "It copies the selected item.", "ok": true },
-        { "t": "It deletes everything.", "ok": false, "why": "Copy does not delete anything. To delete, use Del or Delete." },
-        { "t": "It asks for a coffee break.", "ok": false, "why": "The computer does not take coffee breaks! Copy puts the item in memory so you can paste it." }
+        {
+          "t": "It closes the open program.",
+          "ok": false,
+          "why": "To close a program, click the X at the top right."
+        },
+        {
+          "t": "It copies the selected item.",
+          "ok": true
+        },
+        {
+          "t": "It deletes everything.",
+          "ok": false,
+          "why": "Copy does not delete anything. To delete, use Del or Delete."
+        },
+        {
+          "t": "It asks for a coffee break.",
+          "ok": false,
+          "why": "The computer does not take coffee breaks! Copy puts the item in memory so you can paste it."
+        }
       ]
     },
     {
       "id": 10,
       "q": "Which of these is a browser?",
       "options": [
-        { "t": "Microsoft Word.", "ok": false, "why": "Word is a program for writing documents, not for browsing." },
-        { "t": "Spotify.", "ok": false, "why": "Spotify is used to listen to music." },
-        { "t": "Google Chrome.", "ok": true },
-        { "t": "BroccoloSoft.", "ok": false, "why": "BroccoloSoft does not exist! Real browsers are Chrome, Edge, Firefox or Safari." }
+        {
+          "t": "Microsoft Word.",
+          "ok": false,
+          "why": "Word is a program for writing documents, not for browsing."
+        },
+        {
+          "t": "Spotify.",
+          "ok": false,
+          "why": "Spotify is used to listen to music."
+        },
+        {
+          "t": "Google Chrome.",
+          "ok": true
+        },
+        {
+          "t": "BroccoloSoft.",
+          "ok": false,
+          "why": "BroccoloSoft does not exist! Real browsers are Chrome, Edge, Firefox or Safari."
+        }
       ]
     },
     {
       "id": 11,
       "q": "Where do you plug in a USB stick?",
       "options": [
-        { "t": "In the USB port of the computer.", "ok": true },
-        { "t": "In the charger.", "ok": false, "why": "The charger brings electricity. The USB stick goes in the USB port." },
-        { "t": "In a power socket.", "ok": false, "why": "Warning: never put a USB stick in a power socket. It is dangerous!" },
-        { "t": "In the screen.", "ok": false, "why": "The screen has no inputs. Look for the USB port on the side of the computer." }
+        {
+          "t": "In the USB port of the computer.",
+          "ok": true
+        },
+        {
+          "t": "In the charger.",
+          "ok": false,
+          "why": "The charger brings electricity. The USB stick goes in the USB port."
+        },
+        {
+          "t": "In a power socket.",
+          "ok": false,
+          "why": "Warning: never put a USB stick in a power socket. It is dangerous!"
+        },
+        {
+          "t": "In the screen.",
+          "ok": false,
+          "why": "The screen has no inputs. Look for the USB port on the side of the computer."
+        }
       ]
     },
     {
       "id": 12,
       "q": "What does the \"Enter\" key do?",
       "options": [
-        { "t": "It turns up the volume.", "ok": false, "why": "You change the volume with the speaker keys or with the icon at the bottom right." },
-        { "t": "It turns off the computer.", "ok": false, "why": "Enter does not turn off the computer. It confirms a command or starts a new line." },
-        { "t": "It takes you to another dimension.", "ok": false, "why": "No space travel! Enter confirms a command or starts a new line." },
-        { "t": "It confirms or runs a command, or starts a new line.", "ok": true }
+        {
+          "t": "It turns up the volume.",
+          "ok": false,
+          "why": "You change the volume with the speaker keys or with the icon at the bottom right."
+        },
+        {
+          "t": "It turns off the computer.",
+          "ok": false,
+          "why": "Enter does not turn off the computer. It confirms a command or starts a new line."
+        },
+        {
+          "t": "It takes you to another dimension.",
+          "ok": false,
+          "why": "No space travel! Enter confirms a command or starts a new line."
+        },
+        {
+          "t": "It confirms or runs a command, or starts a new line.",
+          "ok": true
+        }
       ]
     },
     {
       "id": 13,
       "q": "What symbol is usually on the key that turns on the computer?",
       "options": [
-        { "t": "A circle with a vertical line.", "ok": true },
-        { "t": "A yellow triangle.", "ok": false, "why": "A yellow triangle usually means a warning or a danger." },
-        { "t": "A red heart.", "ok": false, "why": "The heart is used for \"Like\", not to turn on." },
-        { "t": "A smiling face.", "ok": false, "why": "The smiley is an emoji! The power symbol is a circle with a vertical line." }
+        {
+          "t": "A circle with a vertical line.",
+          "ok": true
+        },
+        {
+          "t": "A yellow triangle.",
+          "ok": false,
+          "why": "A yellow triangle usually means a warning or a danger."
+        },
+        {
+          "t": "A red heart.",
+          "ok": false,
+          "why": "The heart is used for \"Like\", not to turn on."
+        },
+        {
+          "t": "A smiling face.",
+          "ok": false,
+          "why": "The smiley is an emoji! The power symbol is a circle with a vertical line."
+        }
       ]
     },
     {
       "id": 14,
       "q": "How do you close a program on Windows?",
       "options": [
-        { "t": "By saying \"stop\" out loud.", "ok": false, "why": "The computer does not close programs if you talk to it. Use the X at the top right." },
-        { "t": "By putting the computer in standby.", "ok": false, "why": "Standby pauses the computer, but the program stays open." },
-        { "t": "By clicking the X at the top right.", "ok": true },
-        { "t": "By pressing the Tab key.", "ok": false, "why": "Tab is used to move between fields or to indent text." }
+        {
+          "t": "By saying \"stop\" out loud.",
+          "ok": false,
+          "why": "The computer does not close programs if you talk to it. Use the X at the top right."
+        },
+        {
+          "t": "By putting the computer in standby.",
+          "ok": false,
+          "why": "Standby pauses the computer, but the program stays open."
+        },
+        {
+          "t": "By clicking the X at the top right.",
+          "ok": true
+        },
+        {
+          "t": "By pressing the Tab key.",
+          "ok": false,
+          "why": "Tab is used to move between fields or to indent text."
+        }
       ]
     },
     {
       "id": 15,
       "q": "Where are files downloaded from the Internet?",
       "options": [
-        { "t": "In the digital fridge.", "ok": false, "why": "The digital fridge does not exist! Downloaded files go in the Download folder." },
-        { "t": "In the \"Music\" folder.", "ok": false, "why": "The Music folder has songs. Downloads go in the Download folder." },
-        { "t": "In a drawer near the computer.", "ok": false, "why": "Files are digital. They are in the computer, in the Download folder." },
-        { "t": "In the \"Download\" folder.", "ok": true }
+        {
+          "t": "In the digital fridge.",
+          "ok": false,
+          "why": "The digital fridge does not exist! Downloaded files go in the Download folder."
+        },
+        {
+          "t": "In the \"Music\" folder.",
+          "ok": false,
+          "why": "The Music folder has songs. Downloads go in the Download folder."
+        },
+        {
+          "t": "In a drawer near the computer.",
+          "ok": false,
+          "why": "Files are digital. They are in the computer, in the Download folder."
+        },
+        {
+          "t": "In the \"Download\" folder.",
+          "ok": true
+        }
       ]
     },
     {
       "id": 16,
       "q": "What is the main function of the mouse?",
       "options": [
-        { "t": "Turning on the Wi-Fi.", "ok": false, "why": "You turn on Wi-Fi from the icon at the bottom right. That is not the job of the mouse." },
-        { "t": "Turning off the monitor.", "ok": false, "why": "You turn off the monitor with its button. The mouse moves the cursor." },
-        { "t": "Moving the cursor and selecting objects.", "ok": true },
-        { "t": "Teaching yoga to the computer.", "ok": false, "why": "The computer does not do yoga! The mouse moves the cursor and clicks." }
+        {
+          "t": "Turning on the Wi-Fi.",
+          "ok": false,
+          "why": "You turn on Wi-Fi from the icon at the bottom right. That is not the job of the mouse."
+        },
+        {
+          "t": "Turning off the monitor.",
+          "ok": false,
+          "why": "You turn off the monitor with its button. The mouse moves the cursor."
+        },
+        {
+          "t": "Moving the cursor and selecting objects.",
+          "ok": true
+        },
+        {
+          "t": "Teaching yoga to the computer.",
+          "ok": false,
+          "why": "The computer does not do yoga! The mouse moves the cursor and clicks."
+        }
       ]
     },
     {
       "id": 17,
       "q": "What is a PDF file?",
       "options": [
-        { "t": "A virus.", "ok": false, "why": "A PDF is not a virus. It is a document format (but only open files you trust)." },
-        { "t": "A format for documents that can be read on different devices.", "ok": true },
-        { "t": "A program for listening to music.", "ok": false, "why": "For music, people use files like MP3. PDF is for documents." },
-        { "t": "A digital sandwich with a filling.", "ok": false, "why": "Yum, but no! PDF is a format for documents." }
+        {
+          "t": "A virus.",
+          "ok": false,
+          "why": "A PDF is not a virus. It is a document format (but only open files you trust)."
+        },
+        {
+          "t": "A format for documents that can be read on different devices.",
+          "ok": true
+        },
+        {
+          "t": "A program for listening to music.",
+          "ok": false,
+          "why": "For music, people use files like MP3. PDF is for documents."
+        },
+        {
+          "t": "A digital sandwich with a filling.",
+          "ok": false,
+          "why": "Yum, but no! PDF is a format for documents."
+        }
       ]
     },
     {
       "id": 18,
       "q": "If the computer does not turn on, what do you check first?",
       "options": [
-        { "t": "If you typed the password correctly.", "ok": false, "why": "The password is needed after switching on. If the computer is off, it does not matter." },
-        { "t": "If the Wi-Fi is on.", "ok": false, "why": "Wi-Fi is not needed to turn on the computer." },
-        { "t": "If it is sad.", "ok": false, "why": "Computers have no feelings! First check the power or the battery." },
-        { "t": "If it is connected to the power or charged.", "ok": true }
+        {
+          "t": "If you typed the password correctly.",
+          "ok": false,
+          "why": "The password is needed after switching on. If the computer is off, it does not matter."
+        },
+        {
+          "t": "If the Wi-Fi is on.",
+          "ok": false,
+          "why": "Wi-Fi is not needed to turn on the computer."
+        },
+        {
+          "t": "If it is sad.",
+          "ok": false,
+          "why": "Computers have no feelings! First check the power or the battery."
+        },
+        {
+          "t": "If it is connected to the power or charged.",
+          "ok": true
+        }
       ]
     },
     {
       "id": 19,
       "q": "What does \"saving a file\" mean?",
       "options": [
-        { "t": "Printing it.", "ok": false, "why": "Printing means putting it on paper. Saving means keeping it in the computer." },
-        { "t": "Protecting it with a cape.", "ok": false, "why": "No superheroes! Saving means storing the file so you can find it later." },
-        { "t": "Sending it by post.", "ok": false, "why": "Sending is something else (for example by email). Saving means keeping it." },
-        { "t": "Storing it in the computer or in a cloud.", "ok": true }
+        {
+          "t": "Printing it.",
+          "ok": false,
+          "why": "Printing means putting it on paper. Saving means keeping it in the computer."
+        },
+        {
+          "t": "Protecting it with a cape.",
+          "ok": false,
+          "why": "No superheroes! Saving means storing the file so you can find it later."
+        },
+        {
+          "t": "Sending it by post.",
+          "ok": false,
+          "why": "Sending is something else (for example by email). Saving means keeping it."
+        },
+        {
+          "t": "Storing it in the computer or in a cloud.",
+          "ok": true
+        }
       ]
     },
     {
       "id": 20,
       "q": "What does it mean to \"log out\" of a document or program?",
       "options": [
-        { "t": "To leave an account or turn off the computer.", "ok": true },
-        { "t": "To open a program.", "ok": false, "why": "It is the opposite: to start a program, we say \"open\" or \"launch\"." },
-        { "t": "To destroy the laptop.", "ok": false, "why": "Luckily not! Logging out means leaving your account." },
-        { "t": "To lose the connection with reality.", "ok": false, "why": "Relax, reality stays! Logging out means leaving your account." }
+        {
+          "t": "To leave an account or turn off the computer.",
+          "ok": true
+        },
+        {
+          "t": "To open a program.",
+          "ok": false,
+          "why": "It is the opposite: to start a program, we say \"open\" or \"launch\"."
+        },
+        {
+          "t": "To destroy the laptop.",
+          "ok": false,
+          "why": "Luckily not! Logging out means leaving your account."
+        },
+        {
+          "t": "To lose the connection with reality.",
+          "ok": false,
+          "why": "Relax, reality stays! Logging out means leaving your account."
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "q": "Which of these is a safe password?",
+      "options": [
+        {
+          "t": "A long password with letters, numbers and symbols.",
+          "ok": true
+        },
+        {
+          "t": "Your name and your date of birth.",
+          "ok": false,
+          "why": "Your name and date of birth are easy to guess. A safe password is long and mixes letters, numbers and symbols."
+        },
+        {
+          "t": "123456.",
+          "ok": false,
+          "why": "123456 is the most used password in the world, so it is the first one bad guys try."
+        },
+        {
+          "t": "The word \"password\".",
+          "ok": false,
+          "why": "Too easy to guess! Choose a long password that is hard to imagine."
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "q": "What does the @ symbol mean in an email address?",
+      "options": [
+        {
+          "t": "It separates the user name from the mail service (e.g. mario@gmail.com).",
+          "ok": true
+        },
+        {
+          "t": "It means the email is urgent.",
+          "ok": false,
+          "why": "The @ does not mean urgent. It separates the user name from the mail service."
+        },
+        {
+          "t": "It is used to delete the message.",
+          "ok": false,
+          "why": "To delete, you use the trash. The @ is part of the address."
+        },
+        {
+          "t": "It is a hidden smiley face.",
+          "ok": false,
+          "why": "What an imagination! The @ really separates the user name from the mail service."
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "q": "You get an email asking for your bank password. What do you do?",
+      "options": [
+        {
+          "t": "I reply right away with my password.",
+          "ok": false,
+          "why": "Never! No bank asks for your password by email. It is a scam attempt (phishing)."
+        },
+        {
+          "t": "I do not reply, I do not click links, and I report it or delete it.",
+          "ok": true
+        },
+        {
+          "t": "I forward the email to all my friends.",
+          "ok": false,
+          "why": "Then the scam spreads! Better not to click anything and delete the email."
+        },
+        {
+          "t": "I print the email and take it to the bank with my computer.",
+          "ok": false,
+          "why": "Too much work! Just do not reply and delete the suspicious email."
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "q": "What does it mean to \"upload\" a file?",
+      "options": [
+        {
+          "t": "To put the file in the battery.",
+          "ok": false,
+          "why": "The battery has nothing to do with it: uploading a file means sending it online."
+        },
+        {
+          "t": "To send a file from your device to the Internet, for example to Google Drive.",
+          "ok": true
+        },
+        {
+          "t": "To take a file from the Internet and save it on your computer.",
+          "ok": false,
+          "why": "That is downloading. Uploading is the opposite: from your device to the Internet."
+        },
+        {
+          "t": "To print a file.",
+          "ok": false,
+          "why": "Printing means putting it on paper, not sending it online."
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "q": "What is the cloud?",
+      "options": [
+        {
+          "t": "A program that shows the weather.",
+          "ok": false,
+          "why": "The cloud is not about the weather: it is an online space to save files."
+        },
+        {
+          "t": "A real cloud in the sky that holds data.",
+          "ok": false,
+          "why": "No clouds in the sky! Data is kept on special computers connected to the Internet."
+        },
+        {
+          "t": "A very long cable.",
+          "ok": false,
+          "why": "The cloud is not a cable: it is an online service."
+        },
+        {
+          "t": "An online space where you can save files and get them back from any device.",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "q": "What is a folder on a computer for?",
+      "options": [
+        {
+          "t": "To keep files organized.",
+          "ok": true
+        },
+        {
+          "t": "To cool the computer down.",
+          "ok": false,
+          "why": "Fans cool the computer! A folder is for organizing files."
+        },
+        {
+          "t": "To delete files.",
+          "ok": false,
+          "why": "To delete, you use the Recycle Bin. A folder holds and organizes files."
+        },
+        {
+          "t": "To connect to the Internet.",
+          "ok": false,
+          "why": "To connect to the Internet you need Wi-Fi or a network cable."
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "q": "Which program do you use to make tables and calculations?",
+      "options": [
+        {
+          "t": "A spreadsheet program, like Excel or Google Sheets.",
+          "ok": true
+        },
+        {
+          "t": "A music player.",
+          "ok": false,
+          "why": "A music player is for listening to songs, not for calculations."
+        },
+        {
+          "t": "A chat program.",
+          "ok": false,
+          "why": "A chat program is for writing messages. For tables and calculations there is the spreadsheet."
+        },
+        {
+          "t": "A pedal-powered calculator.",
+          "ok": false,
+          "why": "What an athlete! For tables and calculations you use a spreadsheet, like Excel."
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "q": "Which keyboard shortcut is used to print?",
+      "options": [
+        {
+          "t": "Ctrl + P.",
+          "ok": true
+        },
+        {
+          "t": "Ctrl + Z.",
+          "ok": false,
+          "why": "Ctrl + Z undoes the last action. To print you use Ctrl + P (P as in Print)."
+        },
+        {
+          "t": "Ctrl + S.",
+          "ok": false,
+          "why": "Ctrl + S saves. To print you use Ctrl + P."
+        },
+        {
+          "t": "Ctrl + Y.",
+          "ok": false,
+          "why": "Ctrl + Y repeats an action. To print you use Ctrl + P."
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "q": "You made a typing mistake. Which shortcut undoes the last action?",
+      "options": [
+        {
+          "t": "Ctrl + Z.",
+          "ok": true
+        },
+        {
+          "t": "Ctrl + P.",
+          "ok": false,
+          "why": "Ctrl + P opens the print window. To go back you use Ctrl + Z."
+        },
+        {
+          "t": "Ctrl + A.",
+          "ok": false,
+          "why": "Ctrl + A selects everything. To undo you use Ctrl + Z."
+        },
+        {
+          "t": "Ctrl + Y.",
+          "ok": false,
+          "why": "Ctrl + Y repeats the action you undid. To undo you use Ctrl + Z."
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "q": "Which shortcut selects all the text on a page?",
+      "options": [
+        {
+          "t": "Ctrl + A.",
+          "ok": true
+        },
+        {
+          "t": "Ctrl + V.",
+          "ok": false,
+          "why": "Ctrl + V pastes. To select everything you use Ctrl + A."
+        },
+        {
+          "t": "Ctrl + X.",
+          "ok": false,
+          "why": "Ctrl + X cuts the selected text. To select everything you use Ctrl + A."
+        },
+        {
+          "t": "Ctrl + N.",
+          "ok": false,
+          "why": "Ctrl + N opens a new document. To select everything you use Ctrl + A."
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "q": "What does the \"Cut\" command (Ctrl + X) do?",
+      "options": [
+        {
+          "t": "It cuts the screen with scissors.",
+          "ok": false,
+          "why": "No scissors! Cut takes the text away from where it is, so you can paste it somewhere else."
+        },
+        {
+          "t": "It removes the selected text and keeps it in memory so you can paste it somewhere else.",
+          "ok": true
+        },
+        {
+          "t": "It turns off the computer.",
+          "ok": false,
+          "why": "To turn off the computer you use Start > Shut down, not Ctrl + X."
+        },
+        {
+          "t": "It makes a copy and leaves the original where it is.",
+          "ok": false,
+          "why": "That is the Copy function (Ctrl + C). Cut moves the text instead."
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "q": "What happens to a file when you delete it in the normal way?",
+      "options": [
+        {
+          "t": "It goes to the Recycle Bin and you can still get it back.",
+          "ok": true
+        },
+        {
+          "t": "It disappears forever right away.",
+          "ok": false,
+          "why": "Usually it first goes to the Recycle Bin, where you can still get it back."
+        },
+        {
+          "t": "It goes back onto the Internet.",
+          "ok": false,
+          "why": "The file does not go online: it stays in the computer, in the Recycle Bin."
+        },
+        {
+          "t": "The computer eats it.",
+          "ok": false,
+          "why": "Computers are not hungry! The file goes to the Recycle Bin."
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "q": "Where do you type the address of a website?",
+      "options": [
+        {
+          "t": "In the address bar of the browser.",
+          "ok": true
+        },
+        {
+          "t": "In the Windows taskbar.",
+          "ok": false,
+          "why": "That bar shows the open programs. The address goes in the browser bar, at the top."
+        },
+        {
+          "t": "On the power button.",
+          "ok": false,
+          "why": "The power button turns on the computer, it does not open websites."
+        },
+        {
+          "t": "On the mouse.",
+          "ok": false,
+          "why": "You cannot type on the mouse! The address goes in the browser bar."
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "q": "What does the padlock next to a website address (https) mean?",
+      "options": [
+        {
+          "t": "That the site is closed and cannot be opened.",
+          "ok": false,
+          "why": "The padlock does not mean the site is closed: it means the connection is protected."
+        },
+        {
+          "t": "That the site has a protected connection.",
+          "ok": true
+        },
+        {
+          "t": "That the site is free.",
+          "ok": false,
+          "why": "The padlock is not about price, but about the safety of the connection."
+        },
+        {
+          "t": "That the site has blocked you.",
+          "ok": false,
+          "why": "The padlock is not a block: it means the connection is protected."
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "q": "How can you check if a news story you found online is true?",
+      "options": [
+        {
+          "t": "If it has many \"Likes\", it is surely true.",
+          "ok": false,
+          "why": "Likes do not prove it is true: fake news can be popular too."
+        },
+        {
+          "t": "By comparing it with other trusted sites and checking who wrote it.",
+          "ok": true
+        },
+        {
+          "t": "If it is written all in capital letters.",
+          "ok": false,
+          "why": "Capital letters do not make news true: they are often used just to scare you."
+        },
+        {
+          "t": "If a friend sent it to me.",
+          "ok": false,
+          "why": "Friends can make mistakes too. Always check other trusted sources."
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "q": "Who can you share your password with?",
+      "options": [
+        {
+          "t": "With all my colleagues.",
+          "ok": false,
+          "why": "A password is personal: if you share it, others can use your account."
+        },
+        {
+          "t": "With nobody: it is personal.",
+          "ok": true
+        },
+        {
+          "t": "With anyone who asks me nicely.",
+          "ok": false,
+          "why": "Even if they are nice, someone who asks for your password could be a scammer."
+        },
+        {
+          "t": "With my parrot.",
+          "ok": false,
+          "why": "The parrot would repeat it to everyone! A password is not told to anybody."
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "q": "What does it mean to make a \"backup\"?",
+      "options": [
+        {
+          "t": "To make a safety copy of important files.",
+          "ok": true
+        },
+        {
+          "t": "To turn off the computer.",
+          "ok": false,
+          "why": "Turning off is something else. A backup is a safety copy of your files."
+        },
+        {
+          "t": "To delete all the files.",
+          "ok": false,
+          "why": "That is the opposite! A backup helps you not lose your files."
+        },
+        {
+          "t": "To go back one page.",
+          "ok": false,
+          "why": "You do that with the back arrow of the browser. A backup is a copy of your files."
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "q": "What is an antivirus for?",
+      "options": [
+        {
+          "t": "To protect the computer from viruses and harmful programs.",
+          "ok": true
+        },
+        {
+          "t": "To make the Internet faster.",
+          "ok": false,
+          "why": "An antivirus does not speed up the Internet: it checks that files are not harmful."
+        },
+        {
+          "t": "To cure a cold.",
+          "ok": false,
+          "why": "That is for you, not for the computer! An antivirus protects from computer viruses."
+        },
+        {
+          "t": "To clean the screen.",
+          "ok": false,
+          "why": "For the screen you need a soft cloth. An antivirus protects from viruses."
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "q": "What is Bluetooth for?",
+      "options": [
+        {
+          "t": "To connect nearby devices without wires, like headphones or speakers.",
+          "ok": true
+        },
+        {
+          "t": "To eat blue things.",
+          "ok": false,
+          "why": "The name comes from a Viking king, but you cannot eat it! Bluetooth connects nearby devices."
+        },
+        {
+          "t": "To connect to the Internet all over the world.",
+          "ok": false,
+          "why": "Bluetooth only works over a short distance and it is not the Internet."
+        },
+        {
+          "t": "To print documents on paper.",
+          "ok": false,
+          "why": "Bluetooth does not print: it connects devices like headphones, mice or keyboards."
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "q": "How do you share a file on Google Drive?",
+      "options": [
+        {
+          "t": "With the \"Share\" button and by typing the person's email.",
+          "ok": true
+        },
+        {
+          "t": "By shouting the name of the file.",
+          "ok": false,
+          "why": "The file cannot hear you! Use the Share button."
+        },
+        {
+          "t": "By printing it and handing it over by hand.",
+          "ok": false,
+          "why": "That is not sharing online. With Drive you just press the Share button."
+        },
+        {
+          "t": "By turning off the computer.",
+          "ok": false,
+          "why": "Turning off does not share anything. Use the Share button."
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "q": "Which of these tools is used for a video call?",
+      "options": [
+        {
+          "t": "A spreadsheet.",
+          "ok": false,
+          "why": "A spreadsheet is for tables and numbers, not for talking to people."
+        },
+        {
+          "t": "Google Meet, Zoom or Teams.",
+          "ok": true
+        },
+        {
+          "t": "The Recycle Bin.",
+          "ok": false,
+          "why": "The Recycle Bin holds deleted files: no video calls here."
+        },
+        {
+          "t": "An antivirus.",
+          "ok": false,
+          "why": "An antivirus protects the computer, it does not make video calls."
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "q": "How do you take a \"screenshot\" on Windows?",
+      "options": [
+        {
+          "t": "With Windows + Shift + S you can choose the part to capture.",
+          "ok": true
+        },
+        {
+          "t": "By taking a photo with the laptop.",
+          "ok": false,
+          "why": "You do not need a photo! Windows + Shift + S captures the screen directly."
+        },
+        {
+          "t": "With Ctrl + P.",
+          "ok": false,
+          "why": "Ctrl + P prints. For a screenshot you use Windows + Shift + S."
+        },
+        {
+          "t": "With Ctrl + Z.",
+          "ok": false,
+          "why": "Ctrl + Z undoes an action. For a screenshot you use Windows + Shift + S."
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "q": "What is an app on a smartphone?",
+      "options": [
+        {
+          "t": "A program that you install on the phone to do something.",
+          "ok": true
+        },
+        {
+          "t": "A type of phone case.",
+          "ok": false,
+          "why": "A case protects the phone, but it is not an app."
+        },
+        {
+          "t": "The phone charger.",
+          "ok": false,
+          "why": "The charger gives power. An app is a program (like WhatsApp or Maps)."
+        },
+        {
+          "t": "A little bug that lives in the phone.",
+          "ok": false,
+          "why": "That would be a bug! An app is a program installed on the phone."
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "q": "Why is it important to update your computer and apps?",
+      "options": [
+        {
+          "t": "To fix errors and protect yourself better from dangers.",
+          "ok": true
+        },
+        {
+          "t": "To change the colour of the screen.",
+          "ok": false,
+          "why": "The colour is just a small detail. Updates fix errors and improve safety."
+        },
+        {
+          "t": "To fill up the memory.",
+          "ok": false,
+          "why": "Updates do not fill the memory: they make everything safer."
+        },
+        {
+          "t": "It is not important.",
+          "ok": false,
+          "why": "It really is! Without updates, the computer is more open to viruses and errors."
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "q": "In a spreadsheet, what is the small box called where you write a value?",
+      "options": [
+        {
+          "t": "Cell.",
+          "ok": true
+        },
+        {
+          "t": "Folder.",
+          "ok": false,
+          "why": "A folder holds files. In a spreadsheet the small box is called a cell."
+        },
+        {
+          "t": "Window.",
+          "ok": false,
+          "why": "The window is the whole frame of the program. The small box in the sheet is the cell."
+        },
+        {
+          "t": "Plug.",
+          "ok": false,
+          "why": "The plug goes in the socket! In a spreadsheet you use a cell."
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "q": "Which key do you hold down to write a capital letter?",
+      "options": [
+        {
+          "t": "Esc.",
+          "ok": false,
+          "why": "Esc cancels or exits. For a capital letter you use Shift (the up arrow)."
+        },
+        {
+          "t": "Shift (the up arrow).",
+          "ok": true
+        },
+        {
+          "t": "Tab.",
+          "ok": false,
+          "why": "Tab moves the cursor or indents. For a capital letter you use Shift."
+        },
+        {
+          "t": "Ctrl.",
+          "ok": false,
+          "why": "Ctrl is used for shortcuts. For a capital letter you use Shift."
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "q": "How do you make the content of a web page bigger?",
+      "options": [
+        {
+          "t": "With Ctrl and the + key.",
+          "ok": true
+        },
+        {
+          "t": "With Ctrl and the - key.",
+          "ok": false,
+          "why": "Ctrl and - make the page smaller. To make it bigger you need Ctrl and +."
+        },
+        {
+          "t": "By bringing your face close to the screen.",
+          "ok": false,
+          "why": "Can you see well? Better not to strain your eyes: use Ctrl and +."
+        },
+        {
+          "t": "By pressing Enter.",
+          "ok": false,
+          "why": "Enter confirms a command. To make it bigger use Ctrl and +."
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "q": "Which of these is personal data to protect?",
+      "options": [
+        {
+          "t": "The colour of your T-shirt.",
+          "ok": false,
+          "why": "The colour of a T-shirt does not identify anyone, so it is not data to protect."
+        },
+        {
+          "t": "The number of your credit card.",
+          "ok": true
+        },
+        {
+          "t": "Today's weather.",
+          "ok": false,
+          "why": "The weather is public: it is not personal data."
+        },
+        {
+          "t": "The name of a famous singer.",
+          "ok": false,
+          "why": "A singer's name is public. Personal data is yours, like your card and your tax code."
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "q": "You post a \"public\" photo on social media. Who can see it?",
+      "options": [
+        {
+          "t": "Only me.",
+          "ok": false,
+          "why": "With a public profile or post the photo is not private: many people can see it."
+        },
+        {
+          "t": "Anyone, even people I do not know.",
+          "ok": true
+        },
+        {
+          "t": "Only my relatives.",
+          "ok": false,
+          "why": "Only if you set privacy that way. If it is public, anyone can see it."
+        },
+        {
+          "t": "Only people who have the same phone.",
+          "ok": false,
+          "why": "The type of phone does not matter. If it is public, everyone can see it."
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "q": "What is a QR code, like the one on a restaurant menu?",
+      "options": [
+        {
+          "t": "A square of dots that you scan with the camera to open a link.",
+          "ok": true
+        },
+        {
+          "t": "A type of square pizza.",
+          "ok": false,
+          "why": "It may look like a pizza, but it is a code you scan with the camera."
+        },
+        {
+          "t": "A password to write on the table.",
+          "ok": false,
+          "why": "It is not a password: it is a code that the phone camera reads."
+        },
+        {
+          "t": "A type of cable.",
+          "ok": false,
+          "why": "It is not a cable! It is a square of dots that opens a link with the camera."
+        }
       ]
     }
   ]
