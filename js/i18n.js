@@ -35,11 +35,12 @@ function loadFont() {
 export async function setLang(code) {
   if (!LANGS[code]) code = 'it';
   if (!cache[code]) {
-    const [domande, uiData] = await Promise.all([
+    const [domande, uiData, spiega] = await Promise.all([
       getJson(`data/domande.${code}.json`),
       getJson(`data/ui.${code}.json`),
+      getJson(`data/spiega.${code}.json`),
     ]);
-    cache[code] = { domande, ui: uiData };
+    cache[code] = { domande, ui: uiData, spiega };
   }
   current = code;
   ui = cache[code].ui;
@@ -54,6 +55,7 @@ export async function setLang(code) {
 }
 
 export const getLang = () => current;
+export const explain = (id) => cache[current].spiega[id] || '';
 export const questions = () => cache[current].domande.questions;
 
 export function t(key, vars = {}) {

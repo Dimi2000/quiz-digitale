@@ -30,5 +30,6 @@
   "readyTitle": "Ready for the test!",
   "readyText": "You answered all the wrong questions correctly. Now retake the test!",
   "mute": "Mute",
-  "unmute": "Sound on"
+  "unmute": "Sound on",
+  "explainTitle": "How it works"
 }

@@ -1,5 +1,6 @@
-import { LANGS, detectLang, setLang, getLang, questions, t } from './i18n.js';
-import { isMuted, setMuted, sound, vibrate, burstStars, confetti } from './fx.js';
+import { LANGS, detectLang, setLang, getLang, questions, explain, t } from './i18n.js';
+import { VISUALS, richText } from './visuals.js';
+import { isMuted, setMuted, sound, vibrate, confetti } from './fx.js';
 
 const $ = (s) => document.querySelector(s);
 const screen = $('#screen');
@@ -12,6 +13,10 @@ const shuffle = (a) => {
   }
   return a;
 };
+
+const ARROW = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+const CHECK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+const html = (tag, cls, h) => { const e = document.createElement(tag); e.className = cls; e.innerHTML = h; return e; };
 
 function el(tag, props = {}, ...kids) {
   const e = document.createElement(tag);
@@ -97,7 +102,7 @@ function answer(optIdx, btn) {
   const opt = qById(c.id).options[optIdx];
   if (opt.ok) {
     c.done = true;
-    c.msg = { kind: 'ok', text: t('correct') };
+    c.msg = { kind: 'ok', text: t('correct'), expl: true };
     const first = !c.mistake;
     S.xp += first ? 10 : 3;
     if (first) S.streak++;
@@ -105,7 +110,6 @@ function answer(optIdx, btn) {
     sound.correct();
     vibrate(40);
     render();
-    burstStars(document.querySelector('.opt.right'));
   } else {
     c.mistake = true;
     c.disabled.push(optIdx);
@@ -173,13 +177,15 @@ function renderQuestion() {
     ? `${t('trainTitle')} · ${t('trainLeft', { n: S.queue.length })}`
     : t('questionOf', { n: S.pos + 1, total: S.total });
 
-  const opts = c.order.map((i) => {
+  const opts = c.order.map((i, pos) => {
     const o = q.options[i];
     const cls = ['btn', 'opt'];
     if (c.done && o.ok) cls.push('right');
     if (c.disabled.includes(i)) cls.push('wrong');
     if (c.msg && c.msg.shake === i) cls.push('shake');
-    const b = el('button', { class: cls.join(' '), type: 'button', onclick: () => answer(i) }, o.t);
+    const mark = c.done && o.ok ? '✓' : c.disabled.includes(i) ? '✕' : 'ABCD'[pos];
+    const b = el('button', { class: cls.join(' '), type: 'button', onclick: () => answer(i) },
+      el('span', { class: 'letter' }, mark), el('span', { class: 'txt' }, o.t));
     if (c.disabled.includes(i) || c.done) b.disabled = true;
     return b;
   });
@@ -187,8 +193,16 @@ function renderQuestion() {
   const fb = el('div', { class: 'feedback', 'aria-live': 'polite' });
   if (c.msg) {
     fb.classList.add(c.msg.kind);
-    fb.append(el('strong', {}, c.msg.text));
+    fb.append(html('div', 'fbhead', (c.msg.kind === 'ok' ? CHECK : '') ) );
+    fb.lastChild.append(el('strong', {}, c.msg.text));
     if (c.msg.why) fb.append(el('p', {}, c.msg.why));
+    if (c.msg.expl) {
+      const ex = el('div', { class: 'expl' });
+      const viz = VISUALS[c.id];
+      if (viz) ex.append(html('figure', 'viz', viz()));
+      ex.append(el('h4', {}, t('explainTitle')), html('p', '', richText(explain(c.id))));
+      fb.append(ex);
+    }
   }
 
   screen.append(
@@ -199,12 +213,15 @@ function renderQuestion() {
       el('h2', { class: 'qtext' }, q.q),
       el('div', { class: 'opts' }, opts),
       fb,
-      c.done
-        ? el('button', { class: 'btn primary big', type: 'button', onclick: advance }, t('next'))
-        : el('button', { class: 'btn ghost', type: 'button', onclick: dontKnow }, t('dontKnow'))
+      el('div', { class: 'actions' },
+        c.done
+          ? el('button', { class: 'btn primary', type: 'button', onclick: advance },
+              el('span', {}, t('next').replace(/\s*[→←]+\s*$/, '')), html('span', 'ico arrow', ARROW))
+          : el('button', { class: 'btn ghost', type: 'button', onclick: dontKnow }, t('dontKnow')))
     )
   );
   if (train) screen.querySelector('.progress').hidden = true;
+  if (c.done) fb.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
 }
 
 function renderResults() {

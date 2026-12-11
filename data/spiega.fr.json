@@ -1,0 +1,22 @@
+{
+  "1": "Sur l'ordinateur portable, cherche le bouton marche/arrêt : en général il est au-dessus du clavier, en haut à droite, ou sur le côté. Appuie une fois dessus et attends que l'écran s'allume.",
+  "2": "En bas à droite, près de l'horloge, il y a l'icône du Wi-Fi. Clique dessus, choisis le nom de ton réseau et écris le mot de passe. Puis appuie sur Connecter.",
+  "3": "En bas à droite, près de l'horloge, il y a l'icône de la batterie. Si tu vois une prise ou un éclair, l'ordinateur est en train de se charger.",
+  "4": "Sélectionne le texte ou l'image, puis appuie sur [[Ctrl]] + [[C]] pour copier. Va à l'endroit où tu veux le mettre et appuie sur [[Ctrl]] + [[V]] pour coller. L'original reste où il est.",
+  "5": "Google est un moteur de recherche : écris ce que tu cherches dans la barre et appuie sur [[Enter]]. Il te montre beaucoup de pages sur ce sujet.",
+  "6": "ChatGPT est une intelligence artificielle : tu écris une question et il répond comme dans une discussion. Il peut se tromper, donc vérifie toujours les réponses importantes.",
+  "7": "Google Drive est un espace de stockage en ligne. Tu peux créer des documents, les enregistrer et les partager avec d'autres personnes grâce à un lien. Tu les retrouves sur n'importe quel ordinateur ou téléphone.",
+  "8": "Avec Google Docs, tu écris des textes directement dans le navigateur. Le texte s'enregistre tout seul et tu peux le partager : plusieurs personnes peuvent écrire ensemble.",
+  "9": "Fais un clic droit sur l'élément et choisis Copier. Puis va où tu veux et, avec le clic droit, choisis Coller. C'est comme [[Ctrl]] + [[C]] et [[Ctrl]] + [[V]].",
+  "10": "Le navigateur est le programme que tu utilises pour naviguer sur Internet. Exemples : Google Chrome, Microsoft Edge, Firefox et Safari. Word sert à écrire et Spotify pour la musique.",
+  "11": "La prise USB est une petite fente rectangulaire sur le côté de l'ordinateur. Insère la clé dans le bon sens, sans forcer.",
+  "12": "[[Enter]] valide une commande. Quand tu écris un texte, il passe à la ligne suivante.",
+  "13": "Le symbole de marche/arrêt est un cercle ouvert en haut, avec une petite ligne verticale. Tu le trouves sur le bouton de l'ordinateur et aussi dans le menu Démarrer.",
+  "14": "Chaque fenêtre a une X en haut à droite. Clique sur la X pour fermer le programme. S'il te demande d'enregistrer, choisis Enregistrer.",
+  "15": "Les fichiers téléchargés se trouvent en général dans le dossier Download. Ouvre-le depuis l'Explorateur de fichiers, dans la colonne à gauche.",
+  "16": "La souris déplace la flèche (le curseur) sur l'écran. Avec un clic tu sélectionnes ou tu ouvres, avec le clic droit tu ouvres un menu.",
+  "17": "PDF veut dire Portable Document Format. Un PDF s'affiche pareil sur un ordinateur, un téléphone et une tablette, sans changer la mise en page.",
+  "18": "Vérifie d'abord le courant : la fiche dans la prise murale et le câble dans l'ordinateur. Si la batterie est vide, laisse-le en charge quelques minutes et réessaie.",
+  "19": "Enregistrer veut dire garder le fichier, pour le retrouver plus tard. Appuie sur [[Ctrl]] + [[S]] ou utilise le bouton Enregistrer. Tu peux l'enregistrer sur l'ordinateur ou dans le cloud, comme Google Drive.",
+  "20": "Se déconnecter veut dire quitter ton compte, pour que personne d'autre ne puisse l'utiliser. Quand tu as fini, déconnecte-toi surtout si l'ordinateur est partagé."
+}

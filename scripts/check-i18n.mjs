@@ -15,6 +15,8 @@ function checkStrings(v, path, tag) {
 
 const itQ = load('domande.it.json');
 const itU = load('ui.it.json');
+const itS = load('spiega.it.json');
+const tok = (s) => (String(s).match(/\[\[.+?\]\]/g) || []).sort().join();
 
 for (const l of langs) {
   const qf = `domande.${l}.json`, uf = `ui.${l}.json`;
@@ -38,6 +40,16 @@ for (const l of langs) {
       if (!!y.why !== !!o.why) err(`${qf}: domanda ${q.id} opzione ${j} why diverso`);
     });
   });
+
+  try {
+    const Sp = load(`spiega.${l}.json`);
+    checkStrings(Sp, 'spiega', `spiega.${l}.json`);
+    for (const id in itS) {
+      if (!Sp[id]) err(`spiega.${l}.json: manca id ${id}`);
+      else if (tok(Sp[id]) !== tok(itS[id])) err(`spiega.${l}.json: token [[..]] diversi in id ${id}`);
+    }
+    Object.keys(Sp).filter((k) => !(k in itS)).forEach((k) => err(`spiega.${l}.json: id in più ${k}`));
+  } catch (e) { err(`spiega.${l}.json: ${e.message}`); }
 
   const ik = Object.keys(itU), lk = Object.keys(U);
   ik.filter((k) => !lk.includes(k)).forEach((k) => err(`${uf}: chiave mancante ${k}`));
