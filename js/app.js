@@ -53,16 +53,20 @@ function updateStats() {
   $('#streakVal').textContent = S.streak;
 }
 
-function startTest() {
+function startTest(kind = 'exam') {
+  S.kind = kind; // 'practice' = tutte le domande, 'exam' = verifica da 20
   S.mode = 'test';
-  S.queue = shuffle(questions().map((q) => q.id)).slice(0, TEST_SIZE); // 20 domande a caso dal banco
+  const ids = shuffle(questions().map((q) => q.id));
+  S.queue = kind === 'exam' ? ids.slice(0, TEST_SIZE) : ids;
   S.total = S.queue.length;
   S.pos = 0;
   S.firstTry = {};
   S.xp = 0;
   S.streak = 0;
-  S.attempts++;
-  localStorage.setItem('attempts', S.attempts);
+  if (kind === 'exam') {
+    S.attempts++;
+    localStorage.setItem('attempts', S.attempts);
+  }
   nextQuestion();
 }
 
@@ -88,7 +92,7 @@ function nextQuestion() {
 
 function finishTest() {
   const score = Object.values(S.firstTry).filter(Boolean).length;
-  if (score > S.best) {
+  if (S.kind === 'exam' && score > S.best) {
     S.best = score;
     localStorage.setItem('best', score);
   }
@@ -156,6 +160,16 @@ function render() {
   if (S.view === 'ready') return renderReady();
 }
 
+function modeBtn(kind, title, desc) {
+  return el('button', { class: 'btn mode' + (kind === 'exam' ? ' primary' : ''), type: 'button', onclick: () => startTest(kind) },
+    el('b', {}, title), el('small', {}, desc));
+}
+
+function goHome() {
+  S.view = 'home';
+  render();
+}
+
 function renderHome() {
   screen.append(
     el('section', { class: 'card center' },
@@ -164,7 +178,9 @@ function renderHome() {
       el('p', { class: 'sub' }, t('subtitle')),
       el('p', { class: 'goal' }, t('goal')),
       S.best ? el('p', { class: 'muted' }, `${t('best')}: ${S.best}/${TEST_SIZE}`) : '',
-      el('button', { class: 'btn primary big', type: 'button', onclick: startTest }, t('start'))
+      el('div', { class: 'modes' },
+        modeBtn('practice', t('modePractice'), t('modePracticeDesc', { n: questions().length })),
+        modeBtn('exam', t('modeExam'), t('modeExamDesc', { n: TEST_SIZE })))
     )
   );
 }
@@ -229,8 +245,11 @@ function renderResults() {
   const score = Object.values(S.firstTry).filter(Boolean).length;
   const wrong = S.total - score;
   const perfect = score === S.total;
-  const badge = perfect ? '🥇' : score >= 16 ? '🥈' : score >= 12 ? '🥉' : '';
-  const msg = perfect ? t('perfect') : score >= 12 ? t('passed') : t('notPassed');
+  const exam = S.kind === 'exam';
+  const ratio = score / S.total;
+  const badge = perfect ? '🥇' : ratio >= 0.8 ? '🥈' : ratio >= 0.6 ? '🥉' : '';
+  const ok = exam ? score >= 12 : ratio >= 0.6;
+  const msg = perfect ? t('perfect') : !exam ? t('practiceMsg') : ok ? t('passed') : t('notPassed');
   const chip = (v, l) => el('div', { class: 'stat' }, el('b', {}, v), el('span', {}, l));
 
   screen.append(
@@ -239,12 +258,13 @@ function renderResults() {
       badge ? el('div', { class: 'badge', 'aria-label': t('badge') }, badge) : '',
       el('div', { class: 'score' }, `${score}/${S.total}`),
       el('p', { class: 'muted' }, t('firstTry')),
-      el('p', { class: 'msg ' + (perfect ? 'win' : score >= 12 ? 'pass' : 'fail') }, msg),
+      el('p', { class: 'msg ' + (perfect ? 'win' : ok ? 'pass' : 'fail') }, msg),
       el('div', { class: 'stats-grid' },
         chip(wrong, t('mistakes')), chip(S.xp, t('totalXp')),
-        chip(S.attempts, t('attempts')), chip(`${S.best}/${S.total}`, t('best'))),
+        ...(exam ? [chip(S.attempts, t('attempts')), chip(`${S.best}/${TEST_SIZE}`, t('best'))] : [])),
       wrong ? el('button', { class: 'btn primary', type: 'button', onclick: startTrain }, t('trainErrors')) : '',
-      el('button', { class: 'btn ' + (wrong ? 'ghost' : 'primary'), type: 'button', onclick: startTest }, t('retryTest'))
+      el('button', { class: 'btn ' + (wrong ? 'ghost' : 'primary'), type: 'button', onclick: () => startTest(S.kind) }, t('retryTest')),
+      el('button', { class: 'btn ghost', type: 'button', onclick: goHome }, t('home'))
     )
   );
 }
@@ -255,7 +275,7 @@ function renderReady() {
       el('div', { class: 'mascot', 'aria-hidden': 'true' }, '🎉'),
       el('h2', {}, t('readyTitle')),
       el('p', {}, t('readyText')),
-      el('button', { class: 'btn primary big', type: 'button', onclick: startTest }, t('retryTest'))
+      el('button', { class: 'btn primary big', type: 'button', onclick: () => startTest('exam') }, t('modeExam'))
     )
   );
 }

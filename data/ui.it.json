@@ -31,5 +31,11 @@
   "readyText": "Hai risposto giusto a tutte le domande sbagliate. Ora rifai il test!",
   "mute": "Muto",
   "unmute": "Audio attivo",
-  "explainTitle": "Come funziona"
+  "explainTitle": "Come funziona",
+  "modePractice": "Allenamento",
+  "modePracticeDesc": "Tutte le {n} domande, con calma",
+  "modeExam": "Verifica",
+  "modeExamDesc": "{n} domande a caso, come l'esame vero",
+  "practiceMsg": "Buon allenamento! Ora prova la verifica.",
+  "home": "Menu"
 }

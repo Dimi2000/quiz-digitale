@@ -31,5 +31,11 @@
   "readyText": "You answered all the wrong questions correctly. Now retake the test!",
   "mute": "Mute",
   "unmute": "Sound on",
-  "explainTitle": "How it works"
+  "explainTitle": "How it works",
+  "modePractice": "Practice",
+  "modePracticeDesc": "All {n} questions, no rush",
+  "modeExam": "Exam",
+  "modeExamDesc": "{n} random questions, like the real test",
+  "practiceMsg": "Good practice! Now try the exam.",
+  "home": "Menu"
 }
